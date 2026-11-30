@@ -218,8 +218,8 @@ export const TEXTES_EN = {
     'A showcase of small apps to try: prize wheel, poll, stock and meal booking, with made-up data.',
   'La liste de courses que toute la famille remplit en même temps, sans créer de compte.':
     'The shopping list the whole family fills in at the same time, with no account to create.',
-  'Le planning des repas partagé : qui cuisine, ce qu’on a aimé, avec des photos.':
-    'The shared meal planner: who cooks, what everyone liked, with photos.',
+  'Le planning des repas partagé : ce qu’on mange, ce qu’on a aimé, avec des photos.':
+    'The shared meal planner: what we eat, what everyone liked, with photos.',
   'Des compteurs pour tout compter, même sans connexion, à garder sur son téléphone.':
     'Counters for counting anything, even offline, to keep on your phone.',
   'La liste de cadeaux de Noël partagée : qui offre quoi, à quel prix, sans doublon.':
@@ -261,14 +261,12 @@ export const TEXTES_EN = {
     'Sharing without an account',
   'Un code à 6 caractères, un lien ou un QR code suffisent pour inviter quelqu’un. Tous les appareils connectés voient les changements à l’instant.':
     'A 6-character code, a link or a QR code is enough to invite someone. Every connected device sees changes instantly.',
-  'Fenêtre de partage d’une liste : code, QR code, lien, export et import':
-    'A list’s sharing window: code, QR code, link, export and import',
-  'Photo par article, recherche, suggestions tirées de l’historique de la liste, export et import au format JSON. Une suppression se rattrape pendant 5 secondes.':
-    'A photo for each item, search, suggestions drawn from the list’s history, JSON export and import. A deletion can be undone for 5 seconds.',
-  'Installable et accessible':
-    'Installable and accessible',
-  'L’application s’installe sur l’écran d’accueil et garde en mémoire la dernière version de chaque liste. Thèmes clair, sombre ou automatique, texte plus grand, contraste renforcé et animations réduites sont au choix.':
-    'The app installs on the home screen and keeps the latest version of each list in memory. Light, dark or automatic theme, larger text, stronger contrast and reduced animations are all optional.',
+  'Fenêtre de partage d’une liste : code, QR code, lien et sauvegarde':
+    'A list’s sharing window: code, QR code, link and backup',
+  'Une photo évite de se tromper de produit en rayon. Les articles déjà achetés sont proposés en un appui, une recherche retrouve une ligne dans une longue liste, et une suppression se rattrape pendant 5 secondes. La liste se sauvegarde dans un fichier, que l’on peut restaurer plus tard.':
+    'A photo stops you picking the wrong product in the aisle. Things you have bought before are suggested in one tap, search finds a line in a long list, and a deletion can be undone for 5 seconds. The list can be backed up to a file and restored later.',
+  'Thèmes clair, sombre ou automatique, texte plus grand, contraste renforcé et animations réduites sont au choix.':
+    'Light, dark or automatic theme, larger text, stronger contrast and reduced animations are all optional.',
   'Une liste de souhaits à partager en lecture seule : vos proches réservent un cadeau en secret, sans que vous voyiez les réservations.':
     'A wish list to share read-only: your loved ones secretly reserve a gift, and you never see the reservations.',
   'Votre liste de souhaits':
@@ -287,10 +285,10 @@ export const TEXTES_EN = {
     'Well-guarded access',
   'Le code, le lien ou le QR code partagés ne donnent accès qu’à la lecture. Modifier la liste demande une clé d’édition personnelle, vérifiée par le serveur.':
     'The shared code, link or QR code only give read access. Editing the list takes a personal edit key, checked by the server.',
-  'En direct et installable':
-    'Live and installable',
-  'Les invités voient les changements instantanément, avec le nombre de personnes connectées. L’application s’installe sur téléphone et propose des thèmes clair, sombre ou automatique et des réglages d’accessibilité.':
-    'Guests see changes instantly, along with the number of people connected. The app installs on a phone and offers light, dark or automatic themes and accessibility settings.',
+  'En direct et accessible':
+    'Live and accessible',
+  'Les invités voient les changements instantanément, avec le nombre de personnes connectées. L’application propose des thèmes clair, sombre ou automatique et des réglages d’accessibilité.':
+    'Guests see changes instantly, along with the number of people connected. The app offers light, dark or automatic themes and accessibility settings.',
   'Une liste de repas partagée en temps réel, sans compte : on décide ensemble de ce qu’on mange, et on garde la trace de ce qu’on a aimé.':
     'A meal list shared in real time, with no account: you decide together what to eat, and keep track of what you liked.',
   'Des repas qui avancent':
@@ -301,8 +299,8 @@ export const TEXTES_EN = {
     'List of four meals, each with its status icon',
   'Une fiche par repas':
     'A card for each meal',
-  'Source (lien ou texte), temps de préparation, jour prévu, commentaire et jusqu’à 10 photos. Une fois le repas testé, il reçoit une note pour savoir s’il revient à table.':
-    'Source (link or text), preparation time, planned day, comment and up to 10 photos. Once the meal has been tried, it gets a rating to decide whether it comes back to the table.',
+  'Source (lien ou texte), temps de préparation, jour prévu, commentaire et jusqu’à 10 photos. Après la dégustation, on donne son verdict, de « Plus jamais » à « Quand tu veux où tu veux ».':
+    'Source (link or text), preparation time, planned day, comment and up to 10 photos. After tasting it, you give your verdict, from “Never again” to “Any time, any place”.',
   'Fiche d’un repas dépliée : statuts, source, temps de préparation, planification et commentaire':
     'An expanded meal card: statuses, source, preparation time, scheduling and comment',
   'Un planning de la semaine':
@@ -313,12 +311,12 @@ export const TEXTES_EN = {
     'Weekly planner with one meal a day, from Tuesday to Friday',
   'Un historique utile':
     'A useful history',
-  'Un repas fait quitte la liste mais reste dans l’historique, avec des statistiques (notes, temps de préparation, repas les plus refaits) et un bouton pour le reproposer plus tard.':
-    'A finished meal leaves the list but stays in the history, with statistics (ratings, preparation times, most repeated meals) and a button to suggest it again later.',
-  'Partagé et installable':
-    'Shared and installable',
-  'Un code, un lien ou un QR code ouvrent la liste sur tous les appareils, synchronisés en direct. L’application s’installe sur l’écran d’accueil et propose des réglages d’accessibilité.':
-    'A code, a link or a QR code opens the list on every device, synchronised live. The app installs on the home screen and offers accessibility settings.',
+  'Une fois cuisiné, un repas passe de la liste à l’historique. On y retrouve des statistiques (notes, temps de préparation, repas les plus refaits) et un bouton pour le reproposer plus tard.':
+    'Once cooked, a meal moves from the list to the history. There you find statistics (ratings, preparation times, most repeated meals) and a button to suggest it again later.',
+  'Partagé en direct':
+    'Shared live',
+  'Un code, un lien ou un QR code ouvrent la liste sur tous les appareils, synchronisés en direct.':
+    'A code, a link or a QR code opens the list on every device, synchronised live.',
   'Une carte interactive de monde Minecraft : placez vos lieux, tracez vos chemins et vos zones dans l’Overworld, le Nether et l’End.':
     'An interactive map of a Minecraft world: place your locations and draw your paths and areas in the Overworld, the Nether and the End.',
   'Lieux et catégories':
@@ -365,8 +363,8 @@ export const TEXTES_EN = {
     'Pin a counter to the top, filter by name, archive finished ones and view the combined statistics (total, average, median) of archived counters.',
   'Hors ligne et synchronisable':
     'Offline and syncable',
-  'Les compteurs restent sur l’appareil, sans compte ni serveur : l’application s’installe et fonctionne sans réseau. Un lien, un QR code ou un fichier de sauvegarde les transfère, et un code de synchronisation facultatif les garde à jour entre appareils.':
-    'Counters stay on the device, with no account or server: the app installs and works without a network. A link, a QR code or a backup file transfers them, and an optional sync code keeps them up to date across devices.',
+  'Les compteurs restent sur l’appareil, sans compte ni serveur : l’application fonctionne sans réseau. Un lien, un QR code ou un fichier de sauvegarde les transfère, et un code de synchronisation facultatif les garde à jour entre appareils.':
+    'Counters stay on the device, with no account or server: the app works without a network. A link, a QR code or a backup file transfers them, and an optional sync code keeps them up to date across devices.',
   'Une liste de cadeaux de Noël partagée en temps réel, sans compte : on suit les cadeaux de chaque personne, leur statut et le budget.':
     'A Christmas gift list shared in real time, with no account: keep track of each person’s gifts, their status and the budget.',
   'Un cadeau par personne':
@@ -385,8 +383,8 @@ export const TEXTES_EN = {
     'A photo or a screenshot, and a link to the product page, can be attached to each gift.',
   'Partagée en direct':
     'Shared live',
-  'Un code à 6 caractères, un lien ou un QR code partagent la liste, synchronisée en direct entre tous les appareils connectés. Export et import JSON, annulation pendant 5 secondes et application installable complètent le tout.':
-    'A 6-character code, a link or a QR code shares the list, synchronised live across all connected devices. JSON export and import, a 5-second undo and an installable app complete the picture.',
+  'Un code à 6 caractères, un lien ou un QR code partagent la liste, synchronisée en direct entre tous les appareils connectés. La liste se sauvegarde dans un fichier, et une suppression se rattrape pendant 5 secondes.':
+    'A 6-character code, a link or a QR code shares the list, synchronised live across all connected devices. The list can be backed up to a file, and a deletion can be undone for 5 seconds.',
   'Un tableau pour suivre sa collection de têtes de mobs Minecraft du datapack More Mob Heads : taux de drop, lieu et case « obtenue ».':
     'A table to track your collection of Minecraft mob heads from the More Mob Heads datapack: drop rate, location and an “obtained” checkbox.',
   'Un tableau complet':
@@ -403,8 +401,6 @@ export const TEXTES_EN = {
     'Handy filters',
   'Le filtre accepte plusieurs termes séparés par des virgules (« wolf, cat, panda ») ou un nom exact.':
     'The filter accepts several comma-separated terms (“wolf, cat, panda”) or an exact name.',
-  'Pour tout le monde':
-    'For everyone',
   'Thème automatique, clair ou sombre, texte plus grand, contraste élevé et animations réduites sont au choix.':
     'Automatic, light or dark theme, larger text, high contrast and reduced animations are all optional.',
   'PlusUn, des compteurs indépendants installables et utilisables hors ligne : fonctionnalités et captures d’écran.':
@@ -453,8 +449,8 @@ export const TEXTES_EN = {
     'Cards to hand out',
   'Les grilles s’exportent en PDF, avec plusieurs cartes à remettre aux joueurs.':
     'Grids export to PDF, with several cards to hand to the players.',
-  'Les grilles restent sur l’appareil, et l’application s’installe et fonctionne sans réseau. Un code de synchronisation facultatif les garde à jour entre appareils.':
-    'Grids stay on the device, and the app installs and works without a network. An optional sync code keeps them up to date across devices.',
+  'Les grilles restent sur l’appareil, et l’application fonctionne sans réseau. Un code de synchronisation facultatif les garde à jour entre appareils.':
+    'Grids stay on the device, and the app works without a network. An optional sync code keeps them up to date across devices.',
   'Pokenini, le suivi de sa collection de Pokémon avec albums, élections et petits jeux : fonctionnalités et captures d’écran.':
     'Pokenini, a tracker for your Pokémon collection with albums, elections and small games: features and screenshots.',
   'Quine, un bingo à grilles personnalisées avec détection automatique du bingo : fonctionnalités et captures d’écran.':
@@ -573,4 +569,26 @@ export const TEXTES_EN = {
     'The home page on a computer: albums, elections and games side by side',
   'Une boîte d’album sur ordinateur, avec le statut de chaque Pokémon':
     'An album box on a computer, with each Pokémon’s status',
+  'Liste avec des suggestions d’articles, la photo des tomates et le bouton pour annuler une suppression':
+    'List with item suggestions, a photo of the tomatoes and the button to undo a deletion',
+  'Sur mobile et sur ordinateur':
+    'On mobile and on desktop',
+  'Sur téléphone, l’application s’ajoute à l’écran d’accueil : on glisse un article pour le supprimer, on le photographie en rayon et on partage la liste avec le menu du téléphone. Sur ordinateur, la même liste s’ouvre dans le navigateur, pratique pour la préparer au clavier. La dernière version consultée reste lisible sans réseau.':
+    'On a phone, the app can be added to the home screen: swipe an item to delete it, photograph it in the aisle and share the list with the phone’s menu. On a computer, the same list opens in the browser, handy for preparing it with a keyboard. The last version viewed stays readable without a network.',
+  'Sur téléphone, l’application s’ajoute à l’écran d’accueil pour être consultée en cuisine ou en magasin. Sur ordinateur, plus confortable pour préparer la semaine, une capture d’écran se colle directement dans la fiche d’un repas et les champs de planification se placent côte à côte.':
+    'On a phone, the app can be added to the home screen, to check it in the kitchen or at the shop. On a computer, more comfortable for planning the week, you can paste a screenshot straight into a meal’s card and the planning fields sit side by side.',
+  'Sur téléphone, l’application s’installe sur l’écran d’accueil, les fenêtres s’ouvrent depuis le bas de l’écran et la liste se partage avec le menu du téléphone. Sur ordinateur, elle s’utilise dans le navigateur, avec les fenêtres au centre. Les invités n’ont rien à installer.':
+    'On a phone, the app installs on the home screen, windows open from the bottom of the screen and the list is shared with the phone’s menu. On a computer, it runs in the browser, with windows in the centre. Guests have nothing to install.',
+  'Sur téléphone, l’application s’ajoute à l’écran d’accueil : on glisse un cadeau pour le supprimer et on le photographie en magasin. Sur ordinateur, la même liste s’ouvre dans le navigateur, pratique pour coller les liens des produits.':
+    'On a phone, the app can be added to the home screen: swipe a gift to delete it and photograph it in the shop. On a computer, the same list opens in the browser, handy for pasting product links.',
+  'Sur ordinateur, la liste reste à côté de la carte, un clic droit ouvre un menu et des raccourcis clavier accélèrent la saisie. Sur téléphone, la liste passe par-dessus la carte, et les boutons sont agrandis pour les doigts.':
+    'On a computer, the list stays beside the map, a right click opens a menu and keyboard shortcuts speed up entry. On a phone, the list slides over the map, and buttons are enlarged for fingers.',
+  'Sur ordinateur, le tableau se lit d’un seul coup d’œil. Sur téléphone, il se fait défiler de côté et les filtres s’empilent au-dessus. Rien à installer : il suffit d’un navigateur.':
+    'On a computer, the table can be read at a glance. On a phone, it scrolls sideways and the filters stack above it. Nothing to install: a browser is all you need.',
+  'Sur téléphone ou tablette, l’application s’installe et s’ouvre comme les autres, même sans réseau, et les réglages montent depuis le bas de l’écran. Sur ordinateur, elle s’utilise dans le navigateur, avec les réglages au centre.':
+    'On a phone or tablet, the app installs and opens like any other, even without a network, and settings slide up from the bottom of the screen. On a computer, it runs in the browser, with settings in the centre.',
+  'Sur téléphone, une barre de navigation reste en bas de l’écran, à portée de pouce. Sur ordinateur, les albums et leurs statistiques profitent de toute la largeur.':
+    'On a phone, a navigation bar stays at the bottom of the screen, within thumb’s reach. On a computer, albums and their statistics use the full width.',
+  'Sur téléphone, l’application s’installe et la grille se coche du bout du doigt, même sans réseau. Sur ordinateur, plus confortable pour saisir les phrases et imprimer les cartes.':
+    'On a phone, the app installs and you tick the grid with a fingertip, even without a network. On a computer, more comfortable for typing the phrases and printing the cards.',
 };
