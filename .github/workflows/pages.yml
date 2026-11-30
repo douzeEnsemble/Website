@@ -39,7 +39,7 @@ jobs:
         run: sh .github/scripts/wait-release.sh "${{ github.event.workflow_run.head_sha || github.sha }}"
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
-          node-version: 24
+          node-version: 26
       # Le build génère les QR codes avec qrcode-generator (devDependency).
       - run: npm ci
       - run: npm run build
