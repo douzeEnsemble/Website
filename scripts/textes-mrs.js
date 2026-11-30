@@ -218,8 +218,8 @@ export const TEXTES_MRS = {
     'Une vitrine de p’tites applis à essayer, té : roue de tirage, sondage, stock et réservation de repas, avec des données pour de faux.',
   'La liste de courses que toute la famille remplit en même temps, sans créer de compte.':
     'La liste de courses que toute la famille remplit en même temps, sans créer de compte, vé.',
-  'Le planning des repas partagé : qui cuisine, ce qu’on a aimé, avec des photos.':
-    'Le planning des repas en commun : qui cuisine, ce qu’on a aimé, avec des photos, té.',
+  'Le planning des repas partagé : ce qu’on mange, ce qu’on a aimé, avec des photos.':
+    'Le planning des repas en commun : ce qu’on mange, ce qu’on a aimé, avec des photos, té.',
   'Des compteurs pour tout compter, même sans connexion, à garder sur son téléphone.':
     'Des compteurs pour tout compter, même sans réseau, à garder sur son téléphone.',
   'La liste de cadeaux de Noël partagée : qui offre quoi, à quel prix, sans doublon.':
@@ -261,14 +261,12 @@ export const TEXTES_MRS = {
     'On partage sans compte',
   'Un code à 6 caractères, un lien ou un QR code suffisent pour inviter quelqu’un. Tous les appareils connectés voient les changements à l’instant.':
     'Un code à 6 caractères, un lien ou un QR code et tu invites qui tu veux. Tous les appareils connectés voient les changements tout de suite, té.',
-  'Fenêtre de partage d’une liste : code, QR code, lien, export et import':
-    'Fenêtre de partage d’une liste : code, QR code, lien, export et import',
-  'Photo par article, recherche, suggestions tirées de l’historique de la liste, export et import au format JSON. Une suppression se rattrape pendant 5 secondes.':
-    'Une photo par article, la recherche, des suggestions tirées de l’historique de la liste, l’export et l’import en JSON. Si tu supprimes par erreur, tu as 5 secondes pour te rattraper.',
-  'Installable et accessible':
-    'Tu l’installes et tout le monde peut s’en servir',
-  'L’application s’installe sur l’écran d’accueil et garde en mémoire la dernière version de chaque liste. Thèmes clair, sombre ou automatique, texte plus grand, contraste renforcé et animations réduites sont au choix.':
-    'L’appli s’installe sur l’écran d’accueil et garde en mémoire la dernière version de chaque liste. Thème clair, sombre ou automatique, texte plus grand, contraste renforcé et animations réduites : tu choisis.',
+  'Fenêtre de partage d’une liste : code, QR code, lien et sauvegarde':
+    'La fenêtre de partage d’une liste : le code, le QR code, le lien et la sauvegarde',
+  'Une photo évite de se tromper de produit en rayon. Les articles déjà achetés sont proposés en un appui, une recherche retrouve une ligne dans une longue liste, et une suppression se rattrape pendant 5 secondes. La liste se sauvegarde dans un fichier, que l’on peut restaurer plus tard.':
+    'Avec une photo, au rayon, tu te trompes pas de produit. Ce que tu as déjà acheté revient en un doigt, la recherche retrouve une ligne dans une liste longue comme la Canebière, et si tu supprimes par erreur, tu as 5 secondes pour te rattraper. La liste se sauvegarde dans un fichier, et tu la remets quand tu veux.',
+  'Thèmes clair, sombre ou automatique, texte plus grand, contraste renforcé et animations réduites sont au choix.':
+    'Thème clair, sombre ou automatique, texte plus grand, contraste renforcé et animations réduites : tu choisis.',
   'Une liste de souhaits à partager en lecture seule : vos proches réservent un cadeau en secret, sans que vous voyiez les réservations.':
     'Une liste de souhaits à partager en lecture seule : tes proches réservent un cadeau en cachette, sans que tu voies les réservations.',
   'Votre liste de souhaits':
@@ -287,10 +285,10 @@ export const TEXTES_MRS = {
     'Un accès bien gardé, té',
   'Le code, le lien ou le QR code partagés ne donnent accès qu’à la lecture. Modifier la liste demande une clé d’édition personnelle, vérifiée par le serveur.':
     'Le code, le lien ou le QR code qu’on partage donnent seulement le droit de lire. Pour changer la liste, il faut ta clé d’édition à toi, vérifiée par le serveur.',
-  'En direct et installable':
-    'En direct et à installer',
-  'Les invités voient les changements instantanément, avec le nombre de personnes connectées. L’application s’installe sur téléphone et propose des thèmes clair, sombre ou automatique et des réglages d’accessibilité.':
-    'Les invités voient les changements tout de suite, avec le nombre de personnes connectées. L’appli s’installe sur le téléphone et propose des thèmes clair, sombre ou automatique et des réglages d’accessibilité.',
+  'En direct et accessible':
+    'En direct et pour tout le monde',
+  'Les invités voient les changements instantanément, avec le nombre de personnes connectées. L’application propose des thèmes clair, sombre ou automatique et des réglages d’accessibilité.':
+    'Les invités voient les changements tout de suite, avec le nombre de personnes connectées. L’appli propose des thèmes clair, sombre ou automatique et des réglages d’accessibilité.',
   'Une liste de repas partagée en temps réel, sans compte : on décide ensemble de ce qu’on mange, et on garde la trace de ce qu’on a aimé.':
     'Une liste de repas partagée en temps réel, sans compte : on décide ensemble de ce qu’on mange, et on garde la trace de ce qu’on a aimé, vé.',
   'Des repas qui avancent':
@@ -301,8 +299,8 @@ export const TEXTES_MRS = {
     'Liste de quatre repas, chacun avec l’icône de son statut',
   'Une fiche par repas':
     'Une fiche par repas',
-  'Source (lien ou texte), temps de préparation, jour prévu, commentaire et jusqu’à 10 photos. Une fois le repas testé, il reçoit une note pour savoir s’il revient à table.':
-    'La source (lien ou texte), le temps de préparation, le jour prévu, un commentaire et jusqu’à 10 photos. Une fois le repas goûté, il reçoit une note pour savoir s’il revient à table.',
+  'Source (lien ou texte), temps de préparation, jour prévu, commentaire et jusqu’à 10 photos. Après la dégustation, on donne son verdict, de « Plus jamais » à « Quand tu veux où tu veux ».':
+    'La source (lien ou texte), le temps de préparation, le jour prévu, un commentaire et jusqu’à 10 photos. Après la dégustation, tu donnes ton verdict, de « Plus jamais » à « Quand tu veux où tu veux ».',
   'Fiche d’un repas dépliée : statuts, source, temps de préparation, planification et commentaire':
     'Fiche d’un repas dépliée : statuts, source, temps de préparation, planification et commentaire',
   'Un planning de la semaine':
@@ -313,12 +311,12 @@ export const TEXTES_MRS = {
     'Planning de la semaine avec un repas par jour, du mardi au vendredi',
   'Un historique utile':
     'Un historique qui sert',
-  'Un repas fait quitte la liste mais reste dans l’historique, avec des statistiques (notes, temps de préparation, repas les plus refaits) et un bouton pour le reproposer plus tard.':
-    'Un repas fait sort de la liste mais reste dans l’historique, avec des statistiques (notes, temps de préparation, repas les plus refaits) et un bouton pour le reproposer plus tard.',
-  'Partagé et installable':
-    'Partagé et à installer',
-  'Un code, un lien ou un QR code ouvrent la liste sur tous les appareils, synchronisés en direct. L’application s’installe sur l’écran d’accueil et propose des réglages d’accessibilité.':
-    'Un code, un lien ou un QR code ouvrent la liste sur tous les appareils, synchronisés en direct. L’appli s’installe sur l’écran d’accueil et propose des réglages d’accessibilité.',
+  'Une fois cuisiné, un repas passe de la liste à l’historique. On y retrouve des statistiques (notes, temps de préparation, repas les plus refaits) et un bouton pour le reproposer plus tard.':
+    'Une fois cuisiné, le repas passe de la liste à l’historique. Tu y trouves des statistiques (notes, temps de préparation, repas les plus refaits) et un bouton pour le reproposer plus tard.',
+  'Partagé en direct':
+    'Partagé en direct',
+  'Un code, un lien ou un QR code ouvrent la liste sur tous les appareils, synchronisés en direct.':
+    'Un code, un lien ou un QR code ouvrent la liste sur tous les appareils, synchronisés en direct.',
   'Une carte interactive de monde Minecraft : placez vos lieux, tracez vos chemins et vos zones dans l’Overworld, le Nether et l’End.':
     'Une carte interactive de monde Minecraft : place tes lieux, trace tes chemins et tes zones dans l’Overworld, le Nether et l’End.',
   'Lieux et catégories':
@@ -365,8 +363,8 @@ export const TEXTES_MRS = {
     'Épingle un compteur en tête, filtre par nom, archive ceux qui sont finis et regarde les statistiques cumulées (total, moyenne, médiane) des compteurs archivés.',
   'Hors ligne et synchronisable':
     'Hors ligne et synchronisable',
-  'Les compteurs restent sur l’appareil, sans compte ni serveur : l’application s’installe et fonctionne sans réseau. Un lien, un QR code ou un fichier de sauvegarde les transfère, et un code de synchronisation facultatif les garde à jour entre appareils.':
-    'Les compteurs restent sur l’appareil, sans compte ni serveur : l’appli s’installe et marche sans réseau. Un lien, un QR code ou un fichier de sauvegarde les transfère, et un code de synchronisation facultatif les garde à jour entre appareils.',
+  'Les compteurs restent sur l’appareil, sans compte ni serveur : l’application fonctionne sans réseau. Un lien, un QR code ou un fichier de sauvegarde les transfère, et un code de synchronisation facultatif les garde à jour entre appareils.':
+    'Les compteurs restent sur l’appareil, sans compte ni serveur : l’appli marche sans réseau. Un lien, un QR code ou un fichier de sauvegarde les transfère, et un code de synchronisation facultatif les garde à jour entre appareils.',
   'Une liste de cadeaux de Noël partagée en temps réel, sans compte : on suit les cadeaux de chaque personne, leur statut et le budget.':
     'Une liste de cadeaux de Noël partagée en temps réel, sans compte : on suit les cadeaux de chaque personne, leur statut et le budget, té.',
   'Un cadeau par personne':
@@ -385,8 +383,8 @@ export const TEXTES_MRS = {
     'Une photo ou une capture d’écran, et un lien vers la fiche du produit, s’attachent à chaque cadeau.',
   'Partagée en direct':
     'Partagée en direct',
-  'Un code à 6 caractères, un lien ou un QR code partagent la liste, synchronisée en direct entre tous les appareils connectés. Export et import JSON, annulation pendant 5 secondes et application installable complètent le tout.':
-    'Un code à 6 caractères, un lien ou un QR code partagent la liste, synchronisée en direct entre tous les appareils connectés. L’export et l’import en JSON, 5 secondes pour annuler et une appli installable complètent le tout.',
+  'Un code à 6 caractères, un lien ou un QR code partagent la liste, synchronisée en direct entre tous les appareils connectés. La liste se sauvegarde dans un fichier, et une suppression se rattrape pendant 5 secondes.':
+    'Un code à 6 caractères, un lien ou un QR code partagent la liste, synchronisée en direct entre tous les appareils connectés. La liste se sauvegarde dans un fichier, et si tu supprimes par erreur, tu as 5 secondes pour te rattraper.',
   'Un tableau pour suivre sa collection de têtes de mobs Minecraft du datapack More Mob Heads : taux de drop, lieu et case « obtenue ».':
     'Un tableau pour suivre ta collection de têtes de mobs Minecraft du datapack More Mob Heads : taux de drop, lieu et case « obtenue ».',
   'Un tableau complet':
@@ -403,8 +401,6 @@ export const TEXTES_MRS = {
     'Des filtres pratiques',
   'Le filtre accepte plusieurs termes séparés par des virgules (« wolf, cat, panda ») ou un nom exact.':
     'Le filtre accepte plusieurs termes séparés par des virgules (« wolf, cat, panda ») ou un nom exact.',
-  'Pour tout le monde':
-    'Pour tout le monde',
   'Thème automatique, clair ou sombre, texte plus grand, contraste élevé et animations réduites sont au choix.':
     'Thème automatique, clair ou sombre, texte plus grand, contraste élevé et animations réduites : tu choisis.',
   'PlusUn, des compteurs indépendants installables et utilisables hors ligne : fonctionnalités et captures d’écran.':
@@ -453,8 +449,8 @@ export const TEXTES_MRS = {
     'Des cartes à distribuer',
   'Les grilles s’exportent en PDF, avec plusieurs cartes à remettre aux joueurs.':
     'Les grilles s’exportent en PDF, avec plusieurs cartes à donner aux joueurs.',
-  'Les grilles restent sur l’appareil, et l’application s’installe et fonctionne sans réseau. Un code de synchronisation facultatif les garde à jour entre appareils.':
-    'Les grilles restent sur l’appareil, et l’appli s’installe et marche sans réseau. Un code de synchronisation facultatif les garde à jour entre appareils.',
+  'Les grilles restent sur l’appareil, et l’application fonctionne sans réseau. Un code de synchronisation facultatif les garde à jour entre appareils.':
+    'Les grilles restent sur l’appareil, et l’appli marche sans réseau. Un code de synchronisation facultatif les garde à jour entre appareils.',
   'Pokenini, le suivi de sa collection de Pokémon avec albums, élections et petits jeux : fonctionnalités et captures d’écran.':
     'Pokenini, le suivi de ta collection de Pokémon avec des albums, des élections et des petits jeux : les fonctionnalités et les photos d’écran.',
   'Quine, un bingo à grilles personnalisées avec détection automatique du bingo : fonctionnalités et captures d’écran.':
@@ -573,4 +569,26 @@ export const TEXTES_MRS = {
     'L’accueil sur ordinateur : albums, élections et jeux côte à côte',
   'Une boîte d’album sur ordinateur, avec le statut de chaque Pokémon':
     'Une boîte d’album sur ordinateur, avec le statut de chaque Pokémon',
+  'Liste avec des suggestions d’articles, la photo des tomates et le bouton pour annuler une suppression':
+    'La liste avec des suggestions d’articles, la photo des tomates et le bouton pour annuler une suppression',
+  'Sur mobile et sur ordinateur':
+    'Au téléphone et à l’ordinateur',
+  'Sur téléphone, l’application s’ajoute à l’écran d’accueil : on glisse un article pour le supprimer, on le photographie en rayon et on partage la liste avec le menu du téléphone. Sur ordinateur, la même liste s’ouvre dans le navigateur, pratique pour la préparer au clavier. La dernière version consultée reste lisible sans réseau.':
+    'Sur le téléphone, l’appli se met sur l’écran d’accueil : tu glisses un article pour le virer, tu le prends en photo au rayon et tu partages la liste avec le menu du téléphone. Sur l’ordinateur, la même liste s’ouvre dans le navigateur, pratique pour la préparer au clavier. La dernière version que tu as vue reste lisible sans réseau.',
+  'Sur téléphone, l’application s’ajoute à l’écran d’accueil pour être consultée en cuisine ou en magasin. Sur ordinateur, plus confortable pour préparer la semaine, une capture d’écran se colle directement dans la fiche d’un repas et les champs de planification se placent côte à côte.':
+    'Sur le téléphone, l’appli se met sur l’écran d’accueil, pour la regarder à la cuisine ou au magasin. Sur l’ordinateur, plus à l’aise pour préparer la semaine, tu colles une capture d’écran direct dans la fiche du repas et les champs de planification se mettent côte à côte.',
+  'Sur téléphone, l’application s’installe sur l’écran d’accueil, les fenêtres s’ouvrent depuis le bas de l’écran et la liste se partage avec le menu du téléphone. Sur ordinateur, elle s’utilise dans le navigateur, avec les fenêtres au centre. Les invités n’ont rien à installer.':
+    'Sur le téléphone, l’appli s’installe sur l’écran d’accueil, les fenêtres montent du bas de l’écran et la liste se partage avec le menu du téléphone. Sur l’ordinateur, elle marche dans le navigateur, avec les fenêtres au milieu. Les invités, ils ont rien à installer.',
+  'Sur téléphone, l’application s’ajoute à l’écran d’accueil : on glisse un cadeau pour le supprimer et on le photographie en magasin. Sur ordinateur, la même liste s’ouvre dans le navigateur, pratique pour coller les liens des produits.':
+    'Sur le téléphone, l’appli se met sur l’écran d’accueil : tu glisses un cadeau pour le virer et tu le prends en photo au magasin. Sur l’ordinateur, la même liste s’ouvre dans le navigateur, pratique pour coller les liens des produits.',
+  'Sur ordinateur, la liste reste à côté de la carte, un clic droit ouvre un menu et des raccourcis clavier accélèrent la saisie. Sur téléphone, la liste passe par-dessus la carte, et les boutons sont agrandis pour les doigts.':
+    'Sur l’ordinateur, la liste reste à côté de la carte, un clic droit ouvre un menu et les raccourcis clavier font gagner du temps. Sur le téléphone, la liste passe par-dessus la carte, et les boutons sont plus gros pour les doigts.',
+  'Sur ordinateur, le tableau se lit d’un seul coup d’œil. Sur téléphone, il se fait défiler de côté et les filtres s’empilent au-dessus. Rien à installer : il suffit d’un navigateur.':
+    'Sur l’ordinateur, tu vois le tableau d’un seul coup d’œil. Sur le téléphone, tu le fais défiler de côté et les filtres s’empilent au-dessus. Rien à installer : un navigateur, et zou.',
+  'Sur téléphone ou tablette, l’application s’installe et s’ouvre comme les autres, même sans réseau, et les réglages montent depuis le bas de l’écran. Sur ordinateur, elle s’utilise dans le navigateur, avec les réglages au centre.':
+    'Sur le téléphone ou la tablette, l’appli s’installe et s’ouvre comme les autres, même sans réseau, et les réglages montent du bas de l’écran. Sur l’ordinateur, elle marche dans le navigateur, avec les réglages au milieu.',
+  'Sur téléphone, une barre de navigation reste en bas de l’écran, à portée de pouce. Sur ordinateur, les albums et leurs statistiques profitent de toute la largeur.':
+    'Sur le téléphone, une barre de navigation reste en bas de l’écran, sous le pouce. Sur l’ordinateur, les albums et leurs statistiques prennent toute la largeur.',
+  'Sur téléphone, l’application s’installe et la grille se coche du bout du doigt, même sans réseau. Sur ordinateur, plus confortable pour saisir les phrases et imprimer les cartes.':
+    'Sur le téléphone, l’appli s’installe et tu coches la grille du bout du doigt, même sans réseau. Sur l’ordinateur, plus à l’aise pour taper les phrases et imprimer les cartes.',
 };
