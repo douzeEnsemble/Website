@@ -676,20 +676,20 @@ export const TEXTES_EN = {
     'Single page',
   'Une seule page claire : présentation, contact, liens':
     'One clear page: introduction, contact, links',
-  'à partir de 600 €':
-    'from €600',
+  'à partir de 200 €':
+    'from €200',
   'Site multipage':
     'Multi-page website',
   'Plusieurs pages : services, réalisations, contact…':
     'Several pages: services, work, contact…',
-  'à partir de 1 500 €':
-    'from €1,500',
+  'à partir de 500 €':
+    'from €500',
   'Avec administration':
     'With an admin area',
   'Un espace pour modifier vous-même vos contenus':
     'A space to edit your content yourself',
-  'à partir de 1 000 € en plus':
-    'from €1,000 extra',
+  'à partir de 350 € en plus':
+    'from €350 extra',
   'Prix indicatifs. L’adresse, l’hébergement et les données se paient chaque mois ou chaque année ; la taille du projet se paie une fois. Le devis précise tout avant de commencer.':
     'Indicative prices. Address, hosting and data are paid monthly or yearly; the project size is paid once. The quote sets everything out before work starts.',
   'Un projet ? Demandez un devis':
