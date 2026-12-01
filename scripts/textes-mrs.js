@@ -676,20 +676,20 @@ export const TEXTES_MRS = {
     'Une page toute seule',
   'Une seule page claire : présentation, contact, liens':
     'Une seule page bien claire : qui tu es, le contact, les liens',
-  'à partir de 600 €':
-    'à partir de 600 €',
+  'à partir de 200 €':
+    'à partir de 200 €',
   'Site multipage':
     'Un site à plusieurs pages',
   'Plusieurs pages : services, réalisations, contact…':
     'Plusieurs pages : ce que tu fais, ce que tu as fait, le contact…',
-  'à partir de 1 500 €':
-    'à partir de 1 500 €',
+  'à partir de 500 €':
+    'à partir de 500 €',
   'Avec administration':
     'Avec une administration',
   'Un espace pour modifier vous-même vos contenus':
     'Un coin pour changer tes contenus toi-même, sans m’appeler',
-  'à partir de 1 000 € en plus':
-    'à partir de 1 000 € en plus',
+  'à partir de 350 € en plus':
+    'à partir de 350 € en plus',
   'Prix indicatifs. L’adresse, l’hébergement et les données se paient chaque mois ou chaque année ; la taille du projet se paie une fois. Le devis précise tout avant de commencer.':
     'Des prix pour te faire une idée. L’adresse, l’hébergement et les données, ça se paie au mois ou à l’année ; la taille du projet, une seule fois. Le devis te dit tout avant qu’on commence, pas de mauvaise surprise.',
   'Un projet ? Demandez un devis':
