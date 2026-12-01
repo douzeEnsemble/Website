@@ -7,9 +7,11 @@ export const BODY_OUVRANT = '<body>';
 const ACCUEIL = 'accueil';
 
 // Dossier de la page → section dont elle prend la couleur. Les pages de
-// présentation de la personne (points forts et faibles, parcours) suivent « À propos ».
+// présentation de la personne (points forts et faibles, parcours) suivent « À propos »,
+// les tarifs suivent les prestations.
 const SECTIONS = {
   prestations: 'prestations',
+  tarifs: 'prestations',
   realisations: 'realisations',
   contact: 'contact',
   carte: 'carte',

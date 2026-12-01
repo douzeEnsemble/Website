@@ -21,6 +21,11 @@ export const SEO = {
     description:
       'Sites et applications sur mesure, conseil en communication numérique, maintenance et gestion de sites : les prestations de douzeEnsemble.',
   },
+  [join('tarifs', 'index.html')]: {
+    title: 'Tarifs – sites et applications à Aix-en-Provence · douzeEnsemble',
+    description:
+      'Adresse, hébergement, données et taille du projet : les tarifs indicatifs de douzeEnsemble pour un site ou une application, à composer à la carte.',
+  },
   [join('points-forts', 'index.html')]: {
     title: 'Points forts · douzeEnsemble',
     description:

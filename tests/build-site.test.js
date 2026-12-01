@@ -21,7 +21,7 @@ import {
 
 function fakeRepo() {
   const root = mkdtempSync(join(tmpdir(), 'site-'));
-  for (const dir of ['js', 'polices', 'contact', 'prestations', 'points-forts', 'points-faibles', 'deroule', 'realisations', 'qui-suis-je', 'carte', 'apropos', 'tests']) {
+  for (const dir of ['js', 'polices', 'contact', 'prestations', 'tarifs', 'points-forts', 'points-faibles', 'deroule', 'realisations', 'qui-suis-je', 'carte', 'apropos', 'tests']) {
     mkdirSync(join(root, dir));
   }
   writeFileSync(join(root, 'CNAME'), 'www.douzeensemble.fr');
@@ -42,6 +42,10 @@ function fakeRepo() {
   writeFileSync(
     join(root, 'prestations', 'index.html'),
     `prestations ${VERSION_PLACEHOLDER}`,
+  );
+  writeFileSync(
+    join(root, 'tarifs', 'index.html'),
+    `tarifs ${VERSION_PLACEHOLDER}`,
   );
   writeFileSync(
     join(root, 'points-forts', 'index.html'),
@@ -95,6 +99,7 @@ describe('SITE_FILES', () => {
       'js',
       'contact',
       'prestations',
+      'tarifs',
       'points-forts',
       'points-faibles',
       'deroule',
@@ -113,6 +118,7 @@ describe('PAGES', () => {
       'index.html',
       join('contact', 'index.html'),
       join('prestations', 'index.html'),
+      join('tarifs', 'index.html'),
       join('points-forts', 'index.html'),
       join('points-faibles', 'index.html'),
       join('deroule', 'index.html'),
