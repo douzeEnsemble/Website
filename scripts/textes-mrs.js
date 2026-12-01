@@ -591,4 +591,107 @@ export const TEXTES_MRS = {
     'Sur le téléphone, une barre de navigation reste en bas de l’écran, sous le pouce. Sur l’ordinateur, les albums et leurs statistiques prennent toute la largeur.',
   'Sur téléphone, l’application s’installe et la grille se coche du bout du doigt, même sans réseau. Sur ordinateur, plus confortable pour saisir les phrases et imprimer les cartes.':
     'Sur le téléphone, l’appli s’installe et tu coches la grille du bout du doigt, même sans réseau. Sur l’ordinateur, plus à l’aise pour taper les phrases et imprimer les cartes.',
+  // Tarifs
+  'Tarifs':
+    'Les tarifs',
+  'Tarifs – sites et applications à Aix-en-Provence · douzeEnsemble':
+    'Les tarifs – sites et applis à Aix-en-Provence · douzeEnsemble',
+  'Adresse, hébergement, données et taille du projet : les tarifs indicatifs de douzeEnsemble pour un site ou une application, à composer à la carte.':
+    'L’adresse, l’hébergement, les données et la taille du projet : combien ça coûte chez douzeEnsemble, un site ou une appli, à composer comme tu veux.',
+  'Voir les tarifs':
+    'Voir combien ça coûte',
+  'Votre projet se compose à la carte : une adresse, un hébergement, un endroit pour les données et une taille de projet. Choisissez une ligne dans chaque tableau.':
+    'Ton projet, tu le composes à la carte, comme au restaurant : une adresse, un hébergement, un coin pour les données et une taille de projet. Tu prends une ligne dans chaque tableau, té.',
+  'Adresse du site':
+    'L’adresse du site',
+  'Le nom que vos visiteurs tapent pour vous trouver.':
+    'Le nom que tes visiteurs tapent pour te trouver.',
+  'Option':
+    'Le choix',
+  'Prix':
+    'Combien',
+  'Adresse en github.io':
+    'Une adresse en github.io',
+  'votre-projet.github.io : gratuite, mais peu personnalisée':
+    'ton-projet.github.io : gratuite, mais pas bien personnelle',
+  'Gratuit':
+    'Gratuit',
+  'Sous-domaine douzeensemble.app':
+    'Un sous-domaine douzeensemble.app',
+  'votre-projet.douzeensemble.app : une adresse courte, prête tout de suite':
+    'ton-projet.douzeensemble.app : une adresse courte, prête tout de suite',
+  'Offert':
+    'Offert, cadeau',
+  'Nom de domaine personnalisé':
+    'Un nom de domaine à toi',
+  'votre-nom.fr ou .com, enregistré à votre nom':
+    'ton-nom.fr ou .com, enregistré à ton nom',
+  '10 à 30 € par an':
+    '10 à 30 € l’année',
+  'Hébergement':
+    'L’hébergement',
+  'L’endroit où vit votre site, surveillé et mis à jour.':
+    'Là où il habite, ton site, surveillé et tenu à jour.',
+  'Hébergement statique':
+    'Hébergement statique',
+  'Pour un site sans serveur : pages, contenus, application hors ligne':
+    'Pour un site sans serveur : des pages, des contenus, une appli hors ligne',
+  'Hébergement géré, en Europe':
+    'Hébergement géré, en Europe',
+  'Pour un site avec son petit serveur, sans base de données':
+    'Pour un site avec son petit serveur, sans base de données',
+  'environ 5 € par mois':
+    'dans les 5 € le mois',
+  'Hébergement d’application':
+    'Hébergement d’appli',
+  'Pour une application web installable sur téléphone (PWA), avec son serveur':
+    'Pour une appli web qui s’installe sur le téléphone (PWA), avec son serveur',
+  '8 à 15 € par mois':
+    '8 à 15 € le mois',
+  'Données':
+    'Les données',
+  'Où sont rangées les informations saisies par vos utilisateurs.':
+    'Où on range ce que tapent tes utilisateurs.',
+  'Dans le navigateur':
+    'Dans le navigateur',
+  'Les données restent sur l’appareil du visiteur, sans compte ni partage':
+    'Les données restent sur l’appareil du visiteur, sans compte et sans partage',
+  'Base de données en ligne légère':
+    'Une petite base de données en ligne',
+  'Données partagées entre appareils, pour un usage modeste':
+    'Des données partagées entre les appareils, pour un usage tranquille',
+  'Gratuit, puis environ 5 € par mois':
+    'Gratuit, puis dans les 5 € le mois',
+  'Base de données relationnelle':
+    'Une base de données relationnelle',
+  'Pour des données nombreuses et liées (clients, commandes, réservations) ; incluse avec l’hébergement d’application':
+    'Pour des données en pagaille et bien liées (clients, commandes, réservations) ; comprise avec l’hébergement d’appli',
+  'environ 6 € par mois':
+    'dans les 6 € le mois',
+  'Taille du projet':
+    'La taille du projet',
+  'La conception et le développement, payés une seule fois.':
+    'La conception et le développement, payés une seule fois.',
+  'Page unique':
+    'Une page toute seule',
+  'Une seule page claire : présentation, contact, liens':
+    'Une seule page bien claire : qui tu es, le contact, les liens',
+  'à partir de 600 €':
+    'à partir de 600 €',
+  'Site multipage':
+    'Un site à plusieurs pages',
+  'Plusieurs pages : services, réalisations, contact…':
+    'Plusieurs pages : ce que tu fais, ce que tu as fait, le contact…',
+  'à partir de 1 500 €':
+    'à partir de 1 500 €',
+  'Avec administration':
+    'Avec une administration',
+  'Un espace pour modifier vous-même vos contenus':
+    'Un coin pour changer tes contenus toi-même, sans m’appeler',
+  'à partir de 1 000 € en plus':
+    'à partir de 1 000 € en plus',
+  'Prix indicatifs. L’adresse, l’hébergement et les données se paient chaque mois ou chaque année ; la taille du projet se paie une fois. Le devis précise tout avant de commencer.':
+    'Des prix pour te faire une idée. L’adresse, l’hébergement et les données, ça se paie au mois ou à l’année ; la taille du projet, une seule fois. Le devis te dit tout avant qu’on commence, pas de mauvaise surprise.',
+  'Un projet ? Demandez un devis':
+    'Un projet ? Demande un devis, té',
 };

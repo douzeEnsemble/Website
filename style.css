@@ -1751,3 +1751,79 @@ p.lien-fleche-ligne {
 .lien-fleche:focus-visible::after {
   transform: var(--survol-avance);
 }
+
+/* Tarifs : un tableau par choix (adresse, hébergement, données, taille du
+   projet) dans les cartes des prestations ; le prix s'aligne à droite. */
+.tarifs .prestations-liste {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+}
+
+.tarifs-table {
+  width: 100%;
+  overflow-wrap: anywhere;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.tarifs-table thead th {
+  padding: 0 0 0.35rem;
+  color: var(--texte-doux);
+  font-size: 0.8rem;
+  font-weight: normal;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tarifs-table tbody :where(th, td) {
+  padding: 0.6rem 0;
+  border-top: 0.0625rem solid var(--filet);
+  vertical-align: top;
+}
+
+.tarifs-table tbody th {
+  padding-right: 1rem;
+  font-weight: normal;
+  text-align: left;
+}
+
+.tarifs-table thead th:last-child,
+.tarifs-table td {
+  text-align: right;
+}
+
+.tarif-nom {
+  display: block;
+  font-weight: bold;
+}
+
+.tarif-detail {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--texte-doux);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.tarifs-table td {
+  width: 30%;
+  color: color-mix(in srgb, var(--k) 45%, var(--texte));
+  font-weight: bold;
+}
+
+.tarifs-note {
+  max-width: 40rem;
+  margin: 2rem auto 0;
+  color: var(--texte-doux);
+  font-size: 0.9rem;
+  text-wrap: balance;
+}
+
+/* Prestations : lien vers les tarifs, centré sous les cartes. */
+.tarifs-lien {
+  margin: 2rem 0 0;
+}
+
+.tarifs-lien .lien-fleche {
+  display: inline-block;
+}
