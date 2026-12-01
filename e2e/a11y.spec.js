@@ -31,6 +31,7 @@ async function violations(page) {
 const pagesFrancaises = [
   { nom: 'accueil', chemin: '/' },
   { nom: 'prestations', chemin: '/prestations/' },
+  { nom: 'tarifs', chemin: '/tarifs/' },
   { nom: 'points forts', chemin: '/points-forts/' },
   { nom: 'points faibles', chemin: '/points-faibles/' },
   { nom: 'déroulé d’un projet', chemin: '/deroule/' },
@@ -131,6 +132,7 @@ for (const { nom, chemin } of pages) {
 // dessous, sur ordinateur comme sur mobile, avec ou sans texte agrandi.
 const PAGES_LONGUES = [
   '/prestations/',
+  '/tarifs/',
   '/points-forts/',
   '/points-faibles/',
   '/deroule/',
