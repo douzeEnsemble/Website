@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tarifs – sites et applications à Aix-en-Provence · douzeEnsemble</title>
+    <!--SEO-->
+    <link rel="stylesheet" href="../style.css">
+    <script type="module" src="../js/partage-main.js"></script>
+    <script type="module" src="../js/preferences-main.js"></script>
+    <script type="module" src="../js/menu-main.js"></script>
+  </head>
+  <body>
+    <!--PREFERENCES-->
+    <!--LOGO-->
+    <nav class="menu" aria-label="Menu">
+      <ul>
+        <li><a href="../">Accueil</a></li>
+        <li><a href="../prestations/">Prestations</a></li>
+        <li><a href="../deroule/">Déroulé d’un projet</a></li>
+        <li><a href="../realisations/">Réalisations</a></li>
+        <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+    <!--PARTAGE-->
+    <main class="prestations tarifs">
+      <h1>Tarifs</h1>
+      <p class="prestations-intro">Votre projet se compose à la carte : une adresse, un hébergement, un endroit pour les données et une taille de projet. Choisissez une ligne dans chaque tableau.</p>
+      <ul class="prestations-liste">
+        <li class="prestation">
+          <span class="prestation-numero" aria-hidden="true">01</span>
+          <h2 id="tarifs-adresse">Adresse du site</h2>
+          <p>Le nom que vos visiteurs tapent pour vous trouver.</p>
+          <table class="tarifs-table" aria-labelledby="tarifs-adresse">
+            <thead>
+              <tr><th scope="col">Option</th><th scope="col">Prix</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Adresse en github.io</span> <span class="tarif-detail">votre-projet.github.io : gratuite, mais peu personnalisée</span></th>
+                <td>Gratuit</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Sous-domaine douzeensemble.app</span> <span class="tarif-detail">votre-projet.douzeensemble.app : une adresse courte, prête tout de suite</span></th>
+                <td>Offert</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Nom de domaine personnalisé</span> <span class="tarif-detail">votre-nom.fr ou .com, enregistré à votre nom</span></th>
+                <td>10 à 30 € par an</td>
+              </tr>
+            </tbody>
+          </table>
+        </li>
+        <li class="prestation">
+          <span class="prestation-numero" aria-hidden="true">02</span>
+          <h2 id="tarifs-hebergement">Hébergement</h2>
+          <p>L’endroit où vit votre site, surveillé et mis à jour.</p>
+          <table class="tarifs-table" aria-labelledby="tarifs-hebergement">
+            <thead>
+              <tr><th scope="col">Option</th><th scope="col">Prix</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Hébergement statique</span> <span class="tarif-detail">Pour un site sans serveur : pages, contenus, application hors ligne</span></th>
+                <td>Gratuit</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Hébergement géré, en Europe</span> <span class="tarif-detail">Pour un site avec son petit serveur, sans base de données</span></th>
+                <td>environ 5 € par mois</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Hébergement d’application</span> <span class="tarif-detail">Pour une application web installable sur téléphone (PWA), avec son serveur</span></th>
+                <td>8 à 15 € par mois</td>
+              </tr>
+            </tbody>
+          </table>
+        </li>
+        <li class="prestation">
+          <span class="prestation-numero" aria-hidden="true">03</span>
+          <h2 id="tarifs-donnees">Données</h2>
+          <p>Où sont rangées les informations saisies par vos utilisateurs.</p>
+          <table class="tarifs-table" aria-labelledby="tarifs-donnees">
+            <thead>
+              <tr><th scope="col">Option</th><th scope="col">Prix</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Dans le navigateur</span> <span class="tarif-detail">Les données restent sur l’appareil du visiteur, sans compte ni partage</span></th>
+                <td>Gratuit</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Base de données en ligne légère</span> <span class="tarif-detail">Données partagées entre appareils, pour un usage modeste</span></th>
+                <td>Gratuit, puis environ 5 € par mois</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Base de données relationnelle</span> <span class="tarif-detail">Pour des données nombreuses et liées (clients, commandes, réservations) ; incluse avec l’hébergement d’application</span></th>
+                <td>environ 6 € par mois</td>
+              </tr>
+            </tbody>
+          </table>
+        </li>
+        <li class="prestation">
+          <span class="prestation-numero" aria-hidden="true">04</span>
+          <h2 id="tarifs-projet">Taille du projet</h2>
+          <p>La conception et le développement, payés une seule fois.</p>
+          <table class="tarifs-table" aria-labelledby="tarifs-projet">
+            <thead>
+              <tr><th scope="col">Option</th><th scope="col">Prix</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Page unique</span> <span class="tarif-detail">Une seule page claire : présentation, contact, liens</span></th>
+                <td>à partir de 200 €</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Site multipage</span> <span class="tarif-detail">Plusieurs pages : services, réalisations, contact…</span></th>
+                <td>à partir de 500 €</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="tarif-nom">Avec administration</span> <span class="tarif-detail">Un espace pour modifier vous-même vos contenus</span></th>
+                <td>à partir de 350 € en plus</td>
+              </tr>
+            </tbody>
+          </table>
+        </li>
+      </ul>
+      <p class="tarifs-note">Prix indicatifs. L’adresse, l’hébergement et les données se paient chaque mois ou chaque année ; la taille du projet se paie une fois. Le devis précise tout avant de commencer.</p>
+      <p class="prestations-contact"><a class="prestations-cta" href="../contact/">Un projet ? Demandez un devis</a></p>
+    </main>
+    <footer class="pied-version">
+      <nav class="pied-liens" aria-label="Et aussi">
+        <ul>
+          <li><a href="./" aria-current="page">Tarifs</a></li>
+          <li><a href="../qui-suis-je/">Qui suis-je</a></li>
+          <li><a href="../points-forts/">Points forts</a></li>
+          <li><a href="../carte/">Carte de visite</a></li>
+          <li><a href="../apropos/">À propos</a></li>
+        </ul>
+      </nav>
+      <p>Version <span class="app-version">dev</span></p>
+      <!--LANGUES-->
+    </footer>
+  </body>
+</html>

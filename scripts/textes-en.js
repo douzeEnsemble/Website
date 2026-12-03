@@ -591,4 +591,107 @@ export const TEXTES_EN = {
     'On a phone, a navigation bar stays at the bottom of the screen, within thumb’s reach. On a computer, albums and their statistics use the full width.',
   'Sur téléphone, l’application s’installe et la grille se coche du bout du doigt, même sans réseau. Sur ordinateur, plus confortable pour saisir les phrases et imprimer les cartes.':
     'On a phone, the app installs and you tick the grid with a fingertip, even without a network. On a computer, more comfortable for typing the phrases and printing the cards.',
+  // Tarifs
+  'Tarifs':
+    'Pricing',
+  'Tarifs – sites et applications à Aix-en-Provence · douzeEnsemble':
+    'Pricing – websites and applications in Aix-en-Provence · douzeEnsemble',
+  'Adresse, hébergement, données et taille du projet : les tarifs indicatifs de douzeEnsemble pour un site ou une application, à composer à la carte.':
+    'Address, hosting, data and project size: douzeEnsemble’s indicative prices for a website or an application, to mix and match.',
+  'Voir les tarifs':
+    'See pricing',
+  'Votre projet se compose à la carte : une adresse, un hébergement, un endroit pour les données et une taille de projet. Choisissez une ligne dans chaque tableau.':
+    'Your project is built to order: an address, hosting, a place for the data and a project size. Pick one line in each table.',
+  'Adresse du site':
+    'Website address',
+  'Le nom que vos visiteurs tapent pour vous trouver.':
+    'The name your visitors type to find you.',
+  'Option':
+    'Option',
+  'Prix':
+    'Price',
+  'Adresse en github.io':
+    'github.io address',
+  'votre-projet.github.io : gratuite, mais peu personnalisée':
+    'your-project.github.io: free, but not very personal',
+  'Gratuit':
+    'Free',
+  'Sous-domaine douzeensemble.app':
+    'douzeensemble.app subdomain',
+  'votre-projet.douzeensemble.app : une adresse courte, prête tout de suite':
+    'your-project.douzeensemble.app: a short address, ready right away',
+  'Offert':
+    'Included',
+  'Nom de domaine personnalisé':
+    'Custom domain name',
+  'votre-nom.fr ou .com, enregistré à votre nom':
+    'your-name.fr or .com, registered in your name',
+  '10 à 30 € par an':
+    '€10 to €30 a year',
+  'Hébergement':
+    'Hosting',
+  'L’endroit où vit votre site, surveillé et mis à jour.':
+    'Where your website lives, monitored and kept up to date.',
+  'Hébergement statique':
+    'Static hosting',
+  'Pour un site sans serveur : pages, contenus, application hors ligne':
+    'For a website without a server: pages, content, offline app',
+  'Hébergement géré, en Europe':
+    'Managed hosting, in Europe',
+  'Pour un site avec son petit serveur, sans base de données':
+    'For a website with its own small server, without a database',
+  'environ 5 € par mois':
+    'about €5 a month',
+  'Hébergement d’application':
+    'Application hosting',
+  'Pour une application web installable sur téléphone (PWA), avec son serveur':
+    'For a web app you can install on a phone (PWA), with its server',
+  '8 à 15 € par mois':
+    '€8 to €15 a month',
+  'Données':
+    'Data',
+  'Où sont rangées les informations saisies par vos utilisateurs.':
+    'Where the information your users enter is stored.',
+  'Dans le navigateur':
+    'In the browser',
+  'Les données restent sur l’appareil du visiteur, sans compte ni partage':
+    'Data stays on the visitor’s device, with no account and no sharing',
+  'Base de données en ligne légère':
+    'Lightweight online database',
+  'Données partagées entre appareils, pour un usage modeste':
+    'Data shared between devices, for modest use',
+  'Gratuit, puis environ 5 € par mois':
+    'Free, then about €5 a month',
+  'Base de données relationnelle':
+    'Relational database',
+  'Pour des données nombreuses et liées (clients, commandes, réservations) ; incluse avec l’hébergement d’application':
+    'For large, linked data (customers, orders, bookings); included with application hosting',
+  'environ 6 € par mois':
+    'about €6 a month',
+  'Taille du projet':
+    'Project size',
+  'La conception et le développement, payés une seule fois.':
+    'Design and development, paid once.',
+  'Page unique':
+    'Single page',
+  'Une seule page claire : présentation, contact, liens':
+    'One clear page: introduction, contact, links',
+  'à partir de 200 €':
+    'from €200',
+  'Site multipage':
+    'Multi-page website',
+  'Plusieurs pages : services, réalisations, contact…':
+    'Several pages: services, work, contact…',
+  'à partir de 500 €':
+    'from €500',
+  'Avec administration':
+    'With an admin area',
+  'Un espace pour modifier vous-même vos contenus':
+    'A space to edit your content yourself',
+  'à partir de 350 € en plus':
+    'from €350 extra',
+  'Prix indicatifs. L’adresse, l’hébergement et les données se paient chaque mois ou chaque année ; la taille du projet se paie une fois. Le devis précise tout avant de commencer.':
+    'Indicative prices. Address, hosting and data are paid monthly or yearly; the project size is paid once. The quote sets everything out before work starts.',
+  'Un projet ? Demandez un devis':
+    'Got a project? Ask for a quote',
 };
