@@ -8,6 +8,7 @@ import {
   IMAGE_ALT,
   IMAGE_URL,
   SEO,
+  PAGES_CACHEES,
   SEO_MARKER,
   injectSeo,
   jsonLd,
@@ -177,12 +178,19 @@ describe('injectSeo', () => {
   });
 });
 
+describe('pages cachées', () => {
+  it('portent noindex, les autres non', () => {
+    expect(seoHtml(PAGES_CACHEES[0])).toContain('<meta name="robots" content="noindex">');
+    expect(seoHtml('index.html')).not.toContain('noindex');
+  });
+});
+
 describe('sitemapXml', () => {
   const xml = sitemapXml();
 
   it('écrit une entrée par ligne, sans séparateur entre elles', () => {
     const lignes = xml.split('\n');
-    expect(lignes).toHaveLength(Object.keys(SEO).length * LANGUES.length + 4);
+    expect(lignes).toHaveLength((Object.keys(SEO).length - PAGES_CACHEES.length) * LANGUES.length + 4);
     expect(lignes.slice(2, -3).every((l) => /^ {2}<url>.*<\/url>$/.test(l))).toBe(true);
     expect(xml.endsWith('</url>\n</urlset>\n')).toBe(true);
   });
@@ -195,7 +203,8 @@ describe('sitemapXml', () => {
 
   it('liste chaque page référencée dans chaque langue', () => {
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    expect(locs).toHaveLength(Object.keys(SEO).length * LANGUES.length);
+    expect(locs).toHaveLength((Object.keys(SEO).length - PAGES_CACHEES.length) * LANGUES.length);
+    expect(locs.some((l) => l.includes('/tarifs/'))).toBe(false);
     expect(locs.slice(0, 4)).toEqual([
       'https://www.douzeensemble.fr/',
       'https://www.douzeensemble.fr/en/',

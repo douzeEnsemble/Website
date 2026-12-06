@@ -1819,11 +1819,3 @@ p.lien-fleche-ligne {
   text-wrap: balance;
 }
 
-/* Prestations : lien vers les tarifs, centré sous les cartes. */
-.tarifs-lien {
-  margin: 2rem 0 0;
-}
-
-.tarifs-lien .lien-fleche {
-  display: inline-block;
-}

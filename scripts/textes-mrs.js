@@ -598,8 +598,6 @@ export const TEXTES_MRS = {
     'Les tarifs – sites et applis à Aix-en-Provence · douzeEnsemble',
   'Adresse, hébergement, données et taille du projet : les tarifs indicatifs de douzeEnsemble pour un site ou une application, à composer à la carte.':
     'L’adresse, l’hébergement, les données et la taille du projet : combien ça coûte chez douzeEnsemble, un site ou une appli, à composer comme tu veux.',
-  'Voir les tarifs':
-    'Voir combien ça coûte',
   'Votre projet se compose à la carte : une adresse, un hébergement, un endroit pour les données et une taille de projet. Choisissez une ligne dans chaque tableau.':
     'Ton projet, tu le composes à la carte, comme au restaurant : une adresse, un hébergement, un coin pour les données et une taille de projet. Tu prends une ligne dans chaque tableau, té.',
   'Adresse du site':
