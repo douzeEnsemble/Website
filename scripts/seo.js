@@ -21,7 +21,7 @@ export const SEO = {
     description:
       'Sites et applications sur mesure, conseil en communication numérique, maintenance et gestion de sites : les prestations de douzeEnsemble.',
   },
-  [join('8c1cbd39731eb8b3', 'index.html')]: {
+  [join('tarifs-cigale-7294', 'index.html')]: {
     title: 'Tarifs – sites et applications à Aix-en-Provence · douzeEnsemble',
     description:
       'Adresse, hébergement, données et taille du projet : les tarifs indicatifs de douzeEnsemble pour un site ou une application, à composer à la carte.',
@@ -181,7 +181,7 @@ export function jsonLd(file, langue = LANGUE_PAR_DEFAUT, env = {}) {
 }
 
 // Pages sans aucun lien depuis le site : ni plan du site, ni indexation.
-export const PAGES_CACHEES = [join('8c1cbd39731eb8b3', 'index.html')];
+export const PAGES_CACHEES = [join('tarifs-cigale-7294', 'index.html')];
 
 // Balises d'en-tête d'une page : description, adresse canonique, aperçu Open
 // Graph (LinkedIn, WhatsApp, Facebook…) et carte Twitter, icônes, données

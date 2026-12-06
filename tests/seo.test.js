@@ -204,7 +204,7 @@ describe('sitemapXml', () => {
   it('liste chaque page référencée dans chaque langue', () => {
     const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     expect(locs).toHaveLength((Object.keys(SEO).length - PAGES_CACHEES.length) * LANGUES.length);
-    expect(locs.some((l) => l.includes('/8c1cbd39731eb8b3/'))).toBe(false);
+    expect(locs.some((l) => l.includes('/tarifs-cigale-7294/'))).toBe(false);
     expect(locs.slice(0, 4)).toEqual([
       'https://www.douzeensemble.fr/',
       'https://www.douzeensemble.fr/en/',

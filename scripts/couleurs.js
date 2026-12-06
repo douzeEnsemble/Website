@@ -11,7 +11,7 @@ const ACCUEIL = 'accueil';
 // les tarifs suivent les prestations.
 const SECTIONS = {
   prestations: 'prestations',
-  '8c1cbd39731eb8b3': 'prestations',
+  'tarifs-cigale-7294': 'prestations',
   realisations: 'realisations',
   contact: 'contact',
   carte: 'carte',
