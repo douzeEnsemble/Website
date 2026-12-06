@@ -22,7 +22,7 @@ describe('sectionDe', () => {
 
   it('fait hériter les sous-pages de leur section', () => {
     expect(sectionDe('realisations/quine/index.html')).toBe('realisations');
-    expect(sectionDe('tarifs/index.html')).toBe('prestations');
+    expect(sectionDe('8c1cbd39731eb8b3/index.html')).toBe('prestations');
     for (const dossier of [
       'points-forts',
       'points-faibles',
