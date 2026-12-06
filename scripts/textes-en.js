@@ -598,8 +598,6 @@ export const TEXTES_EN = {
     'Pricing – websites and applications in Aix-en-Provence · douzeEnsemble',
   'Adresse, hébergement, données et taille du projet : les tarifs indicatifs de douzeEnsemble pour un site ou une application, à composer à la carte.':
     'Address, hosting, data and project size: douzeEnsemble’s indicative prices for a website or an application, to mix and match.',
-  'Voir les tarifs':
-    'See pricing',
   'Votre projet se compose à la carte : une adresse, un hébergement, un endroit pour les données et une taille de projet. Choisissez une ligne dans chaque tableau.':
     'Your project is built to order: an address, hosting, a place for the data and a project size. Pick one line in each table.',
   'Adresse du site':

@@ -180,6 +180,9 @@ export function jsonLd(file, langue = LANGUE_PAR_DEFAUT, env = {}) {
   };
 }
 
+// Pages sans aucun lien depuis le site : ni plan du site, ni indexation.
+export const PAGES_CACHEES = [join('tarifs', 'index.html')];
+
 // Balises d'en-tête d'une page : description, adresse canonique, aperçu Open
 // Graph (LinkedIn, WhatsApp, Facebook…) et carte Twitter, icônes, données
 // structurées.
@@ -197,7 +200,10 @@ export function seoHtml(file, langue = LANGUE_PAR_DEFAUT, env = {}) {
     ),
     `<link rel="alternate" hreflang="x-default" href="${pageUrl(file)}">`,
   ].join('\n    ');
-  return `<meta name="description" content="${contenu}">
+  const robots = PAGES_CACHEES.includes(file)
+    ? '\n    <meta name="robots" content="noindex">'
+    : '';
+  return `<meta name="description" content="${contenu}">${robots}
     <link rel="canonical" href="${url}">
     ${alternates}
     <meta property="og:type" content="website">
@@ -225,6 +231,7 @@ export function injectSeo(html, file, langue = LANGUE_PAR_DEFAUT, env = {}) {
 // (`dates`) et les versions de la page dans les autres langues (plus `x-default`, le français).
 export function sitemapXml(dates = {}) {
   const urls = Object.keys(SEO)
+    .filter((file) => !PAGES_CACHEES.includes(file))
     .flatMap((file) =>
       LANGUES.map((langue) => {
         const lastmod = dates[file] ? `<lastmod>${dates[file]}</lastmod>` : '';
