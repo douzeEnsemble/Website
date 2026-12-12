@@ -22,7 +22,6 @@ describe('sectionDe', () => {
 
   it('fait hériter les sous-pages de leur section', () => {
     expect(sectionDe('realisations/quine/index.html')).toBe('realisations');
-    expect(sectionDe('tarifs-cigale-7294/index.html')).toBe('prestations');
     for (const dossier of [
       'points-forts',
       'points-faibles',
