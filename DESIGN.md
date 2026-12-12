@@ -130,7 +130,7 @@ Les titres ont du caractère (Bricolage Grotesque, très gras), le texte courant
 
 La famille ne doit jamais ressembler à un gabarit SaaS, à un site d'agence tape-à-l'œil, à une application enfantine ou à un outil administratif.
 
-**Famille.** Chaque application est un intercalaire du même classeur. Elle reprend : le monogramme « dE », les neutres, les titres en Bricolage Grotesque et le texte en police système, la carte à filet de couleur, le bouton pilule (rempli pour l'action principale), les réglages de thème et d'accessibilité. Elle choisit un seul accent qui lui est propre. L'orange de marque reste au monogramme et à douzeensemble.fr. Les accents attribués sont listés dans Colors. Une exception : JourAJour garde ses cartes en relief, sans filet.
+**Famille.** Chaque application est un intercalaire du même classeur. Elle reprend : le monogramme « dE », les neutres, les titres en Bricolage Grotesque et le texte en police système, la carte à filet de couleur, le bouton pilule (rempli pour l'action principale), le bouton « Apparence et accessibilité » en haut à droite. Elle choisit un seul accent qui lui est propre. L'orange de marque reste au monogramme et à douzeensemble.fr. Les accents attribués sont listés dans Colors. Une exception : JourAJour garde ses cartes en relief, sans filet.
 
 **Key Characteristics:**
 - Fond neutre, couleur par intercalaire.
@@ -213,7 +213,7 @@ Une colonne centrée, qui défile normalement. Accueil : 64rem au plus. Pages à
 - L'accueil est une grille « bento » réglée par la largeur de son conteneur : une colonne, deux au-delà de 34rem, quatre au-delà de 52rem, où Réalisations occupe deux colonnes et deux rangées.
 - Les grilles de cartes s'ajustent seules (`minmax(min(100%, 15rem), 1fr)` pour les réalisations, `22rem` pour les prestations), avec 1.25rem d'écart.
 - Seuil unique de petit écran : 40rem. Le menu devient un bouton, la frise passe sur une colonne.
-- Zones fixes : monogramme en haut à gauche, menu en haut à droite, préférences en bas à droite. Le contenu commence sous les 3.5rem du menu.
+- Zones fixes : monogramme en haut à gauche, menu en haut à droite, bouton « Apparence et accessibilité » tout à droite de la même ligne, partage en bas à droite. Le contenu commence sous les 3.5rem du menu.
 - Sur les pages à cartes, le bouton de contact reste collé en bas pendant le défilement.
 - Un contenu court est centré dans la hauteur de l'écran ; le pied de page reste en bas.
 
@@ -241,7 +241,8 @@ Des coins adoucis, à quatre tailles : petit pour les champs, images et monogram
 Des pilules au trait franc. En contour par défaut, remplies pour l'action principale d'un écran d'application.
 - **Action principale** (applications) : « Ajouter », « Créer », « Valider ». Fond à l'encre de l'accent, texte sur fond (blanc le jour, presque noir la nuit). Survol et focus : fond mêlé à 15 % de la couleur du texte. Anneau de focus décalé de 2px.
 - **Pilule** : contour 2px (orange de marque pour l'appel « Un projet ? Parlons-en »), texte gras. Survol et focus : fond teinté à 18 % de la couleur du texte.
-- **Rond** : thème, accessibilité, partage. 44px, contour bordure, fond surface ; la bordure passe à l'accent au survol et au focus.
+- **Rond** : 44px, contour bordure, fond surface ; la bordure passe à l'accent au survol et au focus.
+- **Réglages** : un seul bouton rond (disque à moitié plein) en haut à droite de chaque écran, sur le site comme dans les applications ; jamais flottant sur la saisie. Il ouvre « Apparence et accessibilité » : thème en trois segments (Auto, Clair, Sombre), puis les cases « Texte plus grand », « Contraste élevé » et « Réduire les animations ».
 - **Appel collé** : la même pilule en plus grand (1.3rem), sur un dégradé vers le fond.
 - **Ticket de partage** : la pilule pleine du site (texte sur fond inversé). Les appels du site restent en contour : ce sont des liens, pas des actions.
 

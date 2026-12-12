@@ -502,15 +502,16 @@ export const TEXTES_MRS = {
   ' (nouvel onglet)': ' (nouvel onglet)',
 
   // Préférences d’affichage
-  'Préférences d’affichage': 'Comment tu veux voir le site',
-  'Thème : automatique': 'Thème : automatique',
-  'Thème : clair': 'Thème : clair',
-  'Thème : sombre': 'Thème : sombre',
+  'Apparence et accessibilité': 'Apparence et accessibilité',
+  'Thème': 'Thème',
+  'Auto': 'Auto',
+  'Clair': 'Clair',
+  'Sombre': 'Sombre',
   'Fermer': 'Fermer',
   'Réglages d’accessibilité': 'Réglages d’accessibilité',
   ' Texte plus grand': ' Texte plus grand',
   ' Contraste élevé': ' Contraste élevé',
-  ' Animations réduites': ' Animations réduites',
+  ' Réduire les animations': ' Réduire les animations',
 
   // Partage
   // Logo

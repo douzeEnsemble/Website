@@ -14,7 +14,7 @@
 
 /* Couleurs du site : chaque variable donne sa valeur claire puis sombre
    (light-dark()), le thème suit color-scheme : celui du système par défaut,
-   celui choisi par le visiteur (bouton en bas à droite) sinon. La carte de
+   celui choisi par le visiteur (bouton en haut à droite) sinon. La carte de
    visite garde ses couleurs d'objet imprimé. */
 :root {
   --fond: light-dark(#fff, #0f1419);
@@ -405,7 +405,7 @@ body.awesome .accroche {
 .menu {
   position: fixed;
   top: 1rem;
-  right: 1.25rem;
+  right: 4.75rem;
 
   /* Laisse la place du logo (en haut à gauche) : au-delà, les entrées
      passent à la ligne au lieu de déborder de l'écran. */
@@ -451,7 +451,7 @@ body.awesome .menu {
     box-sizing: border-box;
     display: flex;
     justify-content: flex-end;
-    padding: 0.3rem 0.9rem 0.3rem 3.5rem;
+    padding: 0.3rem 4.25rem 0.3rem 3.5rem;
     border-bottom: 1px solid var(--bordure);
     background: var(--fond);
     mix-blend-mode: normal;
@@ -1358,9 +1358,9 @@ body.awesome .menu :where(a) {
   --survol-avance: none;
 }
 
-/* Préférences d'affichage (A11Y-11) : groupe fixé en bas à droite, boutons
-   d'icône de 44 px, au-dessus du contenu. Le groupe est le premier élément du
-   HTML, donc le premier dans l'ordre de tabulation. */
+/* Préférences d'affichage (A11Y-11) : bouton rond de 44 px en haut à droite,
+   premier élément du HTML, donc premier dans l'ordre de tabulation. Le partage
+   reste en bas à droite. */
 html {
   scroll-padding-bottom: 7rem;
 }
@@ -1372,6 +1372,13 @@ html {
   z-index: 10;
   display: flex;
   gap: 0.5rem;
+}
+
+.preferences-ouvrir {
+  position: fixed;
+  z-index: 11;
+  top: 0.3rem;
+  right: max(0.9rem, env(safe-area-inset-right));
 }
 
 .preferences-bouton {
@@ -1398,18 +1405,6 @@ html {
   height: 1.4rem;
 }
 
-/* Une seule icône de thème à la fois, selon l'état du bouton. */
-.preferences-theme svg {
-  display: none;
-}
-
-.preferences-theme:not([data-theme]) .icone-auto,
-.preferences-theme[data-theme='auto'] .icone-auto,
-.preferences-theme[data-theme='light'] .icone-clair,
-.preferences-theme[data-theme='dark'] .icone-sombre {
-  display: block;
-}
-
 .preferences-dialogue {
   width: min(20rem, calc(100% - 2rem));
   padding: 0;
@@ -1430,7 +1425,7 @@ html {
 }
 
 .preferences-contenu h2 {
-  margin: 0 0 0.75rem;
+  margin: 0 2.5rem 0.75rem 0;
   font-size: 1.2rem;
 }
 
@@ -1451,6 +1446,46 @@ html {
 .preferences-fermer:hover,
 .preferences-fermer:focus-visible {
   background: var(--filet);
+}
+
+.preferences-themes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.25rem;
+  margin: 0 0 0.5rem;
+  padding: 0.2rem;
+  border: 1px solid var(--bordure);
+  border-radius: 2rem;
+}
+
+.preferences-segment {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+
+/* La radio reste là pour le clavier et les lecteurs d'écran : elle couvre le segment, sans se voir. */
+.preferences-segment input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.preferences-segment:has(input:checked) {
+  background: var(--accent-texte);
+  color: var(--surface);
+  font-weight: 700;
+}
+
+.preferences-segment:has(input:focus-visible) {
+  outline: 0.1875rem solid var(--accent-texte);
+  outline-offset: 0.125rem;
 }
 
 .preferences-reglages {

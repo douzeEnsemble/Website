@@ -6,7 +6,6 @@ import {
   THEMES,
   applyPreferences,
   init,
-  nextTheme,
   readPreferences,
   savePreferences,
 } from '../js/preferences.js';
@@ -101,14 +100,6 @@ describe('savePreferences', () => {
   });
 });
 
-describe('nextTheme', () => {
-  it('passe d’Auto à Clair, à Sombre, puis revient à Auto', () => {
-    expect(nextTheme('auto')).toBe('light');
-    expect(nextTheme('light')).toBe('dark');
-    expect(nextTheme('dark')).toBe('auto');
-  });
-});
-
 describe('applyPreferences', () => {
   it('écrit le thème et les réglages actifs sur la racine', () => {
     const root = document.createElement('html');
@@ -144,7 +135,11 @@ describe('init', () => {
   let store;
   let win;
   const stored = () => JSON.parse(store[STORAGE_KEY]);
-  const themeButton = () => document.querySelector('.preferences-theme');
+  const radio = (value) => document.querySelector(`[data-theme-choix][value="${value}"]`);
+  const choose = (value) => {
+    radio(value).checked = true;
+    radio(value).dispatchEvent(new Event('change'));
+  };
   const dialog = () => document.querySelector('.preferences-dialogue');
   const box = (name) => document.querySelector(`[data-preference="${name}"]`);
 
@@ -184,8 +179,7 @@ describe('init', () => {
   it('démarre en Auto sans rien appliquer', () => {
     mount();
     expect(document.documentElement.hasAttribute('data-theme')).toBe(false);
-    expect(themeButton().dataset.theme).toBe('auto');
-    expect(themeButton().getAttribute('aria-label')).toBe('Thème : automatique');
+    expect(radio('auto').checked).toBe(true);
     expect(box('largeText').checked).toBe(false);
     expect(store).toEqual({});
   });
@@ -201,29 +195,28 @@ describe('init', () => {
     expect(root.getAttribute('data-theme')).toBe('dark');
     expect(root.hasAttribute('data-large-text')).toBe(true);
     expect(root.hasAttribute('data-reduce-motion')).toBe(true);
-    expect(themeButton().getAttribute('aria-label')).toBe('Thème : sombre');
+    expect(radio('dark').checked).toBe(true);
     expect(box('largeText').checked).toBe(true);
     expect(box('highContrast').checked).toBe(false);
     expect(box('reduceMotion').checked).toBe(true);
   });
 
-  it('fait tourner le thème à chaque clic et le mémorise', () => {
+  it('applique et mémorise le thème choisi', () => {
     mount();
-    themeButton().click();
+    choose('light');
     expect(document.documentElement.getAttribute('data-theme')).toBe('light');
-    expect(themeButton().getAttribute('aria-label')).toBe('Thème : clair');
     expect(stored().theme).toBe('light');
-    themeButton().click();
+    choose('dark');
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
-    themeButton().click();
+    choose('auto');
     expect(document.documentElement.hasAttribute('data-theme')).toBe(false);
     expect(stored().theme).toBe('auto');
   });
 
-  it('ouvre le dialogue d’accessibilité', () => {
+  it('ouvre le dialogue', () => {
     mount();
     expect(dialog().hasAttribute('open')).toBe(false);
-    document.querySelector('.preferences-accessibilite').click();
+    document.querySelector('.preferences-ouvrir').click();
     expect(dialog().hasAttribute('open')).toBe(true);
   });
 

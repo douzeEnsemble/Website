@@ -502,15 +502,16 @@ export const TEXTES_EN = {
   ' (nouvel onglet)': ' (new tab)',
 
   // Préférences d’affichage
-  'Préférences d’affichage': 'Display preferences',
-  'Thème : automatique': 'Theme: automatic',
-  'Thème : clair': 'Theme: light',
-  'Thème : sombre': 'Theme: dark',
+  'Apparence et accessibilité': 'Appearance and accessibility',
+  'Thème': 'Theme',
+  'Auto': 'Auto',
+  'Clair': 'Light',
+  'Sombre': 'Dark',
   'Fermer': 'Close',
   'Réglages d’accessibilité': 'Accessibility settings',
   ' Texte plus grand': ' Larger text',
   ' Contraste élevé': ' High contrast',
-  ' Animations réduites': ' Reduced motion',
+  ' Réduire les animations': ' Reduce motion',
 
   // Partage
   // Logo
