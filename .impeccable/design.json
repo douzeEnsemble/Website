@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "title": "Design System: douzeEnsemble",
+  "extensions": {
+    "colorMeta": {
+      "orange-marque": {
+        "role": "primary",
+        "displayName": "Orange marque",
+        "canonical": "#fe8a18",
+        "tonalRamp": [
+          "oklch(15% 0.079 56.3)",
+          "oklch(26% 0.123 56.3)",
+          "oklch(37% 0.176 56.3)",
+          "oklch(49% 0.176 56.3)",
+          "oklch(60% 0.176 56.3)",
+          "oklch(72% 0.176 56.3)",
+          "oklch(84% 0.123 56.3)",
+          "oklch(95% 0.079 56.3)"
+        ]
+      },
+      "orange-encre": {
+        "role": "primary",
+        "displayName": "Orange encre",
+        "canonical": "#b85c00",
+        "tonalRamp": [
+          "oklch(15% 0.065 53.8)",
+          "oklch(26% 0.101 53.8)",
+          "oklch(37% 0.144 53.8)",
+          "oklch(49% 0.144 53.8)",
+          "oklch(60% 0.144 53.8)",
+          "oklch(72% 0.144 53.8)",
+          "oklch(84% 0.101 53.8)",
+          "oklch(95% 0.065 53.8)"
+        ]
+      },
+      "bleu-prestations": {
+        "role": "secondary",
+        "displayName": "Bleu prestations",
+        "canonical": "#2f80ed",
+        "tonalRamp": [
+          "oklch(15% 0.082 257.3)",
+          "oklch(26% 0.127 257.3)",
+          "oklch(37% 0.182 257.3)",
+          "oklch(49% 0.182 257.3)",
+          "oklch(60% 0.182 257.3)",
+          "oklch(72% 0.182 257.3)",
+          "oklch(84% 0.127 257.3)",
+          "oklch(95% 0.082 257.3)"
+        ]
+      },
+      "bleu-prestations-encre": {
+        "role": "secondary",
+        "displayName": "Bleu prestations encre",
+        "canonical": "#1d5fbf",
+        "tonalRamp": [
+          "oklch(15% 0.074 258.7)",
+          "oklch(26% 0.115 258.7)",
+          "oklch(37% 0.165 258.7)",
+          "oklch(49% 0.165 258.7)",
+          "oklch(60% 0.165 258.7)",
+          "oklch(72% 0.165 258.7)",
+          "oklch(84% 0.115 258.7)",
+          "oklch(95% 0.074 258.7)"
+        ]
+      },
+      "vert-realisations": {
+        "role": "secondary",
+        "displayName": "Vert realisations",
+        "canonical": "#27ae60",
+        "tonalRamp": [
+          "oklch(15% 0.072 152.4)",
+          "oklch(26% 0.112 152.4)",
+          "oklch(37% 0.160 152.4)",
+          "oklch(49% 0.160 152.4)",
+          "oklch(60% 0.160 152.4)",
+          "oklch(72% 0.160 152.4)",
+          "oklch(84% 0.112 152.4)",
+          "oklch(95% 0.072 152.4)"
+        ]
+      },
+      "vert-realisations-encre": {
+        "role": "secondary",
+        "displayName": "Vert realisations encre",
+        "canonical": "#17753f",
+        "tonalRamp": [
+          "oklch(15% 0.054 152.5)",
+          "oklch(26% 0.084 152.5)",
+          "oklch(37% 0.120 152.5)",
+          "oklch(49% 0.120 152.5)",
+          "oklch(60% 0.120 152.5)",
+          "oklch(72% 0.120 152.5)",
+          "oklch(84% 0.084 152.5)",
+          "oklch(95% 0.054 152.5)"
+        ]
+      },
+      "violet-apropos": {
+        "role": "secondary",
+        "displayName": "Violet apropos",
+        "canonical": "#9b59d0",
+        "tonalRamp": [
+          "oklch(15% 0.082 307.3)",
+          "oklch(26% 0.127 307.3)",
+          "oklch(37% 0.182 307.3)",
+          "oklch(49% 0.182 307.3)",
+          "oklch(60% 0.182 307.3)",
+          "oklch(72% 0.182 307.3)",
+          "oklch(84% 0.127 307.3)",
+          "oklch(95% 0.082 307.3)"
+        ]
+      },
+      "violet-apropos-encre": {
+        "role": "secondary",
+        "displayName": "Violet apropos encre",
+        "canonical": "#7a38ab",
+        "tonalRamp": [
+          "oklch(15% 0.080 307.3)",
+          "oklch(26% 0.125 307.3)",
+          "oklch(37% 0.179 307.3)",
+          "oklch(49% 0.179 307.3)",
+          "oklch(60% 0.179 307.3)",
+          "oklch(72% 0.179 307.3)",
+          "oklch(84% 0.125 307.3)",
+          "oklch(95% 0.080 307.3)"
+        ]
+      },
+      "rose-contact": {
+        "role": "secondary",
+        "displayName": "Rose contact",
+        "canonical": "#eb5a7b",
+        "tonalRamp": [
+          "oklch(15% 0.081 9.6)",
+          "oklch(26% 0.126 9.6)",
+          "oklch(37% 0.180 9.6)",
+          "oklch(49% 0.180 9.6)",
+          "oklch(60% 0.180 9.6)",
+          "oklch(72% 0.180 9.6)",
+          "oklch(84% 0.126 9.6)",
+          "oklch(95% 0.081 9.6)"
+        ]
+      },
+      "rose-contact-encre": {
+        "role": "secondary",
+        "displayName": "Rose contact encre",
+        "canonical": "#b5304f",
+        "tonalRamp": [
+          "oklch(15% 0.076 11.9)",
+          "oklch(26% 0.118 11.9)",
+          "oklch(37% 0.169 11.9)",
+          "oklch(49% 0.169 11.9)",
+          "oklch(60% 0.169 11.9)",
+          "oklch(72% 0.169 11.9)",
+          "oklch(84% 0.118 11.9)",
+          "oklch(95% 0.076 11.9)"
+        ]
+      },
+      "turquoise-carte": {
+        "role": "secondary",
+        "displayName": "Turquoise carte",
+        "canonical": "#14b8a6",
+        "tonalRamp": [
+          "oklch(15% 0.055 182.5)",
+          "oklch(26% 0.086 182.5)",
+          "oklch(37% 0.123 182.5)",
+          "oklch(49% 0.123 182.5)",
+          "oklch(60% 0.123 182.5)",
+          "oklch(72% 0.123 182.5)",
+          "oklch(84% 0.086 182.5)",
+          "oklch(95% 0.055 182.5)"
+        ]
+      },
+      "turquoise-carte-encre": {
+        "role": "secondary",
+        "displayName": "Turquoise carte encre",
+        "canonical": "#0d7d71",
+        "tonalRamp": [
+          "oklch(15% 0.041 183.0)",
+          "oklch(26% 0.064 183.0)",
+          "oklch(37% 0.092 183.0)",
+          "oklch(49% 0.092 183.0)",
+          "oklch(60% 0.092 183.0)",
+          "oklch(72% 0.092 183.0)",
+          "oklch(84% 0.064 183.0)",
+          "oklch(95% 0.041 183.0)"
+        ]
+      },
+      "intercalaire-bleu": {
+        "role": "tertiary",
+        "displayName": "Intercalaire bleu",
+        "canonical": "#2e86de",
+        "tonalRamp": [
+          "oklch(15% 0.070 252.1)",
+          "oklch(26% 0.110 252.1)",
+          "oklch(37% 0.157 252.1)",
+          "oklch(49% 0.157 252.1)",
+          "oklch(60% 0.157 252.1)",
+          "oklch(72% 0.157 252.1)",
+          "oklch(84% 0.110 252.1)",
+          "oklch(95% 0.070 252.1)"
+        ]
+      },
+      "intercalaire-vert": {
+        "role": "tertiary",
+        "displayName": "Intercalaire vert",
+        "canonical": "#17a589",
+        "tonalRamp": [
+          "oklch(15% 0.053 174.4)",
+          "oklch(26% 0.083 174.4)",
+          "oklch(37% 0.118 174.4)",
+          "oklch(49% 0.118 174.4)",
+          "oklch(60% 0.118 174.4)",
+          "oklch(72% 0.118 174.4)",
+          "oklch(84% 0.083 174.4)",
+          "oklch(95% 0.053 174.4)"
+        ]
+      },
+      "intercalaire-rose": {
+        "role": "tertiary",
+        "displayName": "Intercalaire rose",
+        "canonical": "#d63384",
+        "tonalRamp": [
+          "oklch(15% 0.094 355.5)",
+          "oklch(26% 0.146 355.5)",
+          "oklch(37% 0.209 355.5)",
+          "oklch(49% 0.209 355.5)",
+          "oklch(60% 0.209 355.5)",
+          "oklch(72% 0.209 355.5)",
+          "oklch(84% 0.146 355.5)",
+          "oklch(95% 0.094 355.5)"
+        ]
+      },
+      "fond": {
+        "role": "neutral",
+        "displayName": "Fond",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(26% 0.000 89.9)",
+          "oklch(37% 0.000 89.9)",
+          "oklch(49% 0.000 89.9)",
+          "oklch(60% 0.000 89.9)",
+          "oklch(72% 0.000 89.9)",
+          "oklch(84% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "fond-nuit": {
+        "role": "neutral",
+        "displayName": "Fond nuit",
+        "canonical": "#0f1419",
+        "tonalRamp": [
+          "oklch(15% 0.006 248.5)",
+          "oklch(26% 0.009 248.5)",
+          "oklch(37% 0.013 248.5)",
+          "oklch(49% 0.013 248.5)",
+          "oklch(60% 0.013 248.5)",
+          "oklch(72% 0.013 248.5)",
+          "oklch(84% 0.009 248.5)",
+          "oklch(95% 0.006 248.5)"
+        ]
+      },
+      "surface-nuit": {
+        "role": "neutral",
+        "displayName": "Surface nuit",
+        "canonical": "#182029",
+        "tonalRamp": [
+          "oklch(15% 0.009 251.7)",
+          "oklch(26% 0.015 251.7)",
+          "oklch(37% 0.021 251.7)",
+          "oklch(49% 0.021 251.7)",
+          "oklch(60% 0.021 251.7)",
+          "oklch(72% 0.021 251.7)",
+          "oklch(84% 0.015 251.7)",
+          "oklch(95% 0.009 251.7)"
+        ]
+      },
+      "texte": {
+        "role": "neutral",
+        "displayName": "Texte",
+        "canonical": "#05131d",
+        "tonalRamp": [
+          "oklch(15% 0.013 240.3)",
+          "oklch(26% 0.020 240.3)",
+          "oklch(37% 0.029 240.3)",
+          "oklch(49% 0.029 240.3)",
+          "oklch(60% 0.029 240.3)",
+          "oklch(72% 0.029 240.3)",
+          "oklch(84% 0.020 240.3)",
+          "oklch(95% 0.013 240.3)"
+        ]
+      },
+      "texte-nuit": {
+        "role": "neutral",
+        "displayName": "Texte nuit",
+        "canonical": "#e8eaed",
+        "tonalRamp": [
+          "oklch(15% 0.002 258.3)",
+          "oklch(26% 0.003 258.3)",
+          "oklch(37% 0.005 258.3)",
+          "oklch(49% 0.005 258.3)",
+          "oklch(60% 0.005 258.3)",
+          "oklch(72% 0.005 258.3)",
+          "oklch(84% 0.003 258.3)",
+          "oklch(95% 0.002 258.3)"
+        ]
+      },
+      "texte-doux": {
+        "role": "neutral",
+        "displayName": "Texte doux",
+        "canonical": "#3d4650",
+        "tonalRamp": [
+          "oklch(15% 0.009 251.1)",
+          "oklch(26% 0.014 251.1)",
+          "oklch(37% 0.021 251.1)",
+          "oklch(49% 0.021 251.1)",
+          "oklch(60% 0.021 251.1)",
+          "oklch(72% 0.021 251.1)",
+          "oklch(84% 0.014 251.1)",
+          "oklch(95% 0.009 251.1)"
+        ]
+      },
+      "texte-doux-nuit": {
+        "role": "neutral",
+        "displayName": "Texte doux nuit",
+        "canonical": "#b4bac2",
+        "tonalRamp": [
+          "oklch(15% 0.006 255.5)",
+          "oklch(26% 0.009 255.5)",
+          "oklch(37% 0.013 255.5)",
+          "oklch(49% 0.013 255.5)",
+          "oklch(60% 0.013 255.5)",
+          "oklch(72% 0.013 255.5)",
+          "oklch(84% 0.009 255.5)",
+          "oklch(95% 0.006 255.5)"
+        ]
+      },
+      "texte-pale": {
+        "role": "neutral",
+        "displayName": "Texte pale",
+        "canonical": "#6b7480",
+        "tonalRamp": [
+          "oklch(15% 0.010 255.6)",
+          "oklch(26% 0.015 255.6)",
+          "oklch(37% 0.022 255.6)",
+          "oklch(49% 0.022 255.6)",
+          "oklch(60% 0.022 255.6)",
+          "oklch(72% 0.022 255.6)",
+          "oklch(84% 0.015 255.6)",
+          "oklch(95% 0.010 255.6)"
+        ]
+      },
+      "bordure": {
+        "role": "neutral",
+        "displayName": "Bordure",
+        "canonical": "#d5d8dc",
+        "tonalRamp": [
+          "oklch(15% 0.003 255.5)",
+          "oklch(26% 0.004 255.5)",
+          "oklch(37% 0.006 255.5)",
+          "oklch(49% 0.006 255.5)",
+          "oklch(60% 0.006 255.5)",
+          "oklch(72% 0.006 255.5)",
+          "oklch(84% 0.004 255.5)",
+          "oklch(95% 0.003 255.5)"
+        ]
+      },
+      "bordure-nuit": {
+        "role": "neutral",
+        "displayName": "Bordure nuit",
+        "canonical": "#3a424c",
+        "tonalRamp": [
+          "oklch(15% 0.009 254.1)",
+          "oklch(26% 0.014 254.1)",
+          "oklch(37% 0.020 254.1)",
+          "oklch(49% 0.020 254.1)",
+          "oklch(60% 0.020 254.1)",
+          "oklch(72% 0.020 254.1)",
+          "oklch(84% 0.014 254.1)",
+          "oklch(95% 0.009 254.1)"
+        ]
+      },
+      "filet": {
+        "role": "neutral",
+        "displayName": "Filet",
+        "canonical": "#eef0f2",
+        "tonalRamp": [
+          "oklch(15% 0.002 247.9)",
+          "oklch(26% 0.002 247.9)",
+          "oklch(37% 0.003 247.9)",
+          "oklch(49% 0.003 247.9)",
+          "oklch(60% 0.003 247.9)",
+          "oklch(72% 0.003 247.9)",
+          "oklch(84% 0.002 247.9)",
+          "oklch(95% 0.002 247.9)"
+        ]
+      },
+      "app-koikimanke": {
+        "role": "secondary",
+        "displayName": "App koikimanke",
+        "canonical": "#1a7a49",
+        "tonalRamp": [
+          "oklch(15% 0.052 155.4)",
+          "oklch(26% 0.081 155.4)",
+          "oklch(37% 0.116 155.4)",
+          "oklch(49% 0.116 155.4)",
+          "oklch(60% 0.116 155.4)",
+          "oklch(72% 0.116 155.4)",
+          "oklch(84% 0.081 155.4)",
+          "oklch(95% 0.052 155.4)"
+        ]
+      },
+      "app-keskejevoeux": {
+        "role": "secondary",
+        "displayName": "App keskejevoeux",
+        "canonical": "#7a4cc2",
+        "tonalRamp": [
+          "oklch(15% 0.080 298.0)",
+          "oklch(26% 0.124 298.0)",
+          "oklch(37% 0.177 298.0)",
+          "oklch(49% 0.177 298.0)",
+          "oklch(60% 0.177 298.0)",
+          "oklch(72% 0.177 298.0)",
+          "oklch(84% 0.124 298.0)",
+          "oklch(95% 0.080 298.0)"
+        ]
+      },
+      "app-cadeausecret": {
+        "role": "secondary",
+        "displayName": "App cadeausecret",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "oklch(15% 0.080 28.7)",
+          "oklch(26% 0.125 28.7)",
+          "oklch(37% 0.178 28.7)",
+          "oklch(49% 0.178 28.7)",
+          "oklch(60% 0.178 28.7)",
+          "oklch(72% 0.178 28.7)",
+          "oklch(84% 0.125 28.7)",
+          "oklch(95% 0.080 28.7)"
+        ]
+      },
+      "app-plusun": {
+        "role": "secondary",
+        "displayName": "App plusun",
+        "canonical": "#2563eb",
+        "tonalRamp": [
+          "oklch(15% 0.097 262.9)",
+          "oklch(26% 0.151 262.9)",
+          "oklch(37% 0.215 262.9)",
+          "oklch(49% 0.215 262.9)",
+          "oklch(60% 0.215 262.9)",
+          "oklch(72% 0.215 262.9)",
+          "oklch(84% 0.151 262.9)",
+          "oklch(95% 0.097 262.9)"
+        ]
+      },
+      "app-dansmahotte": {
+        "role": "secondary",
+        "displayName": "App dansmahotte",
+        "canonical": "#0f766e",
+        "tonalRamp": [
+          "oklch(15% 0.039 186.4)",
+          "oklch(26% 0.060 186.4)",
+          "oklch(37% 0.086 186.4)",
+          "oklch(49% 0.086 186.4)",
+          "oklch(60% 0.086 186.4)",
+          "oklch(72% 0.086 186.4)",
+          "oklch(84% 0.060 186.4)",
+          "oklch(95% 0.039 186.4)"
+        ]
+      },
+      "app-onmangequoi": {
+        "role": "secondary",
+        "displayName": "App onmangequoi",
+        "canonical": "#66800f",
+        "tonalRamp": [
+          "oklch(15% 0.059 123.0)",
+          "oklch(26% 0.093 123.0)",
+          "oklch(37% 0.132 123.0)",
+          "oklch(49% 0.132 123.0)",
+          "oklch(60% 0.132 123.0)",
+          "oklch(72% 0.132 123.0)",
+          "oklch(84% 0.093 123.0)",
+          "oklch(95% 0.059 123.0)"
+        ]
+      },
+      "app-quine": {
+        "role": "secondary",
+        "displayName": "App quine",
+        "canonical": "#c2255c",
+        "tonalRamp": [
+          "oklch(15% 0.087 6.5)",
+          "oklch(26% 0.135 6.5)",
+          "oklch(37% 0.193 6.5)",
+          "oklch(49% 0.193 6.5)",
+          "oklch(60% 0.193 6.5)",
+          "oklch(72% 0.193 6.5)",
+          "oklch(84% 0.135 6.5)",
+          "oklch(95% 0.087 6.5)"
+        ]
+      },
+      "app-minecarte": {
+        "role": "secondary",
+        "displayName": "App minecarte",
+        "canonical": "#0e7490",
+        "tonalRamp": [
+          "oklch(15% 0.042 223.1)",
+          "oklch(26% 0.065 223.1)",
+          "oklch(37% 0.094 223.1)",
+          "oklch(49% 0.094 223.1)",
+          "oklch(60% 0.094 223.1)",
+          "oklch(72% 0.094 223.1)",
+          "oklch(84% 0.065 223.1)",
+          "oklch(95% 0.042 223.1)"
+        ]
+      },
+      "app-moremobsheads": {
+        "role": "secondary",
+        "displayName": "App moremobsheads",
+        "canonical": "#546478",
+        "tonalRamp": [
+          "oklch(15% 0.017 254.2)",
+          "oklch(26% 0.026 254.2)",
+          "oklch(37% 0.038 254.2)",
+          "oklch(49% 0.038 254.2)",
+          "oklch(60% 0.038 254.2)",
+          "oklch(72% 0.038 254.2)",
+          "oklch(84% 0.026 254.2)",
+          "oklch(95% 0.017 254.2)"
+        ]
+      },
+      "app-demo": {
+        "role": "secondary",
+        "displayName": "App demo",
+        "canonical": "#a23a9a",
+        "tonalRamp": [
+          "oklch(15% 0.080 330.9)",
+          "oklch(26% 0.124 330.9)",
+          "oklch(37% 0.178 330.9)",
+          "oklch(49% 0.178 330.9)",
+          "oklch(60% 0.178 330.9)",
+          "oklch(72% 0.178 330.9)",
+          "oklch(84% 0.124 330.9)",
+          "oklch(95% 0.080 330.9)"
+        ]
+      },
+      "app-jourajour": {
+        "role": "secondary",
+        "displayName": "App jourajour",
+        "canonical": "#3f4bd8",
+        "tonalRamp": [
+          "oklch(15% 0.096 272.1)",
+          "oklch(26% 0.149 272.1)",
+          "oklch(37% 0.212 272.1)",
+          "oklch(49% 0.212 272.1)",
+          "oklch(60% 0.212 272.1)",
+          "oklch(72% 0.212 272.1)",
+          "oklch(84% 0.149 272.1)",
+          "oklch(95% 0.096 272.1)"
+        ]
+      },
+      "encre-monogramme": {
+        "role": "neutral",
+        "displayName": "Encre monogramme",
+        "canonical": "#14110f",
+        "tonalRamp": [
+          "oklch(15% 0.003 55.9)",
+          "oklch(26% 0.004 55.9)",
+          "oklch(37% 0.006 55.9)",
+          "oklch(49% 0.006 55.9)",
+          "oklch(60% 0.006 55.9)",
+          "oklch(72% 0.006 55.9)",
+          "oklch(84% 0.004 55.9)",
+          "oklch(95% 0.003 55.9)"
+        ]
+      },
+      "papier-monogramme": {
+        "role": "neutral",
+        "displayName": "Papier monogramme",
+        "canonical": "#fffdf9",
+        "tonalRamp": [
+          "oklch(15% 0.003 84.6)",
+          "oklch(26% 0.004 84.6)",
+          "oklch(37% 0.006 84.6)",
+          "oklch(49% 0.006 84.6)",
+          "oklch(60% 0.006 84.6)",
+          "oklch(72% 0.006 84.6)",
+          "oklch(84% 0.004 84.6)",
+          "oklch(95% 0.003 84.6)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nom sur l'accueil."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titre de page."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Titre de carte ou de catégorie."
+      },
+      "accroche": {
+        "displayName": "Accroche",
+        "purpose": "Phrase sous le nom."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texte courant."
+      },
+      "body-carte": {
+        "displayName": "Body-carte",
+        "purpose": "Description dans une carte."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Étiquette en capitales."
+      }
+    },
+    "shadows": [
+      {
+        "name": "survol",
+        "value": "0 0.5rem 1.25rem rgb(5 19 29 / 12%)",
+        "purpose": "Carte survolée ou focalisée (40 % de noir en thème sombre)."
+      },
+      {
+        "name": "captures",
+        "value": "0 0.25rem 0.75rem rgb(5 19 29 / 12%)",
+        "purpose": "Captures en éventail."
+      },
+      {
+        "name": "filet-monogramme",
+        "value": "0 0 0 1px #d5d8dc",
+        "purpose": "Détache la tuile du fond."
+      }
+    ],
+    "motion": [
+      {
+        "name": "survol-duree",
+        "value": "0.2s",
+        "purpose": "Bordure, ombre, levée et flèche ; coupé si animations réduites."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "petit-ecran",
+        "value": "40rem"
+      },
+      {
+        "name": "bento-2-colonnes",
+        "value": "34rem (conteneur)"
+      },
+      {
+        "name": "bento-4-colonnes",
+        "value": "52rem (conteneur)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton pilule",
+      "kind": "button",
+      "description": "Appel à l'action, sans remplissage au repos.",
+      "html": "<a class=\"ds-pill\" href=\"#\">Un projet ? Parlons-en</a>",
+      "css": ".ds-pill{display:inline-block;padding:.45em 1.1em;border:.125rem solid #fe8a18;border-radius:2rem;background:#fff;color:#05131d;font:700 .95rem sans-serif;text-decoration:none;cursor:pointer;transition:background-color .2s}.ds-pill:hover,.ds-pill:focus-visible{background:color-mix(in srgb,#05131d 18%,#fff)}",
+      "refersTo": "bouton-pilule"
+    },
+    {
+      "name": "Carte intercalaire cliquable",
+      "kind": "card",
+      "description": "Carte entièrement cliquable : se lève au survol et au focus.",
+      "html": "<a class=\"ds-card ds-card-link\" href=\"#\"><h3>Prestations</h3><p>Sites et applications sur mesure.</p><span class=\"ds-arrow\" aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-card{--k:#2e86de;display:flex;flex-direction:column;gap:.5rem;max-width:18rem;padding:1.25rem;border:.0625rem solid #d5d8dc;border-top:.25rem solid var(--k);border-radius:.75rem;background:color-mix(in srgb,var(--k) 10%,#fff);color:#05131d;font:1rem/1.45 sans-serif;text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}.ds-card h3{margin:0;font:700 1.3rem 'Bricolage Grotesque', sans-serif}.ds-card p{margin:0;color:#3d4650}.ds-card:hover,.ds-card:focus-visible{border-inline-color:color-mix(in srgb,var(--k) 50%,#d5d8dc);border-bottom-color:color-mix(in srgb,var(--k) 50%,#d5d8dc);box-shadow:0 .5rem 1.25rem rgb(5 19 29/12%)}.ds-card-link:hover,.ds-card-link:focus-visible{transform:translateY(-.125rem)}.ds-arrow{align-self:flex-end;color:#b85c00;font-weight:700;font-size:1.3rem}",
+      "refersTo": "carte-intercalaire"
+    },
+    {
+      "name": "Carte intercalaire de texte",
+      "kind": "card",
+      "description": "Carte d'information : ombre et bordure au survol, sans mouvement.",
+      "html": "<div class=\"ds-card\"><h3>Maintenance</h3><p>Mises à jour, corrections et sécurité.</p></div>",
+      "css": ".ds-card{--k:#2e86de;display:flex;flex-direction:column;gap:.5rem;max-width:18rem;padding:1.25rem;border:.0625rem solid #d5d8dc;border-top:.25rem solid var(--k);border-radius:.75rem;background:color-mix(in srgb,var(--k) 10%,#fff);color:#05131d;font:1rem/1.45 sans-serif;text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}.ds-card h3{margin:0;font:700 1.3rem 'Bricolage Grotesque', sans-serif}.ds-card p{margin:0;color:#3d4650}.ds-card:hover,.ds-card:focus-visible{border-inline-color:color-mix(in srgb,var(--k) 50%,#d5d8dc);border-bottom-color:color-mix(in srgb,var(--k) 50%,#d5d8dc);box-shadow:0 .5rem 1.25rem rgb(5 19 29/12%)}",
+      "refersTo": "carte-intercalaire"
+    },
+    {
+      "name": "Pastille",
+      "kind": "chip",
+      "description": "Étiquette non interactive teintée par l'intercalaire.",
+      "html": "<span class=\"ds-chip\">Ensemble</span>",
+      "css": ".ds-chip{display:inline-block;padding:.1rem .7rem;border-radius:1rem;background:color-mix(in srgb,#fe8a18 22%,#fff);color:#05131d;font:700 .8rem sans-serif;letter-spacing:.05em;text-transform:uppercase}",
+      "refersTo": "pastille"
+    },
+    {
+      "name": "Bouton rond",
+      "kind": "button",
+      "description": "Préférences d'affichage, 44px.",
+      "html": "<button class=\"ds-round\" type=\"button\" aria-label=\"Accessibilité\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"4.5\" r=\"1.5\"/><path d=\"M5 8.5l7 1.5 7-1.5M12 10v4.5M9 21l3-6.5 3 6.5\"/></svg></button>",
+      "css": ".ds-round{display:flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border:.125rem solid #d5d8dc;border-radius:50%;background:#fff;color:#05131d;cursor:pointer}.ds-round svg{width:1.4rem;height:1.4rem}.ds-round:hover,.ds-round:focus-visible{border-color:#b85c00}",
+      "refersTo": "bouton-rond"
+    },
+    {
+      "name": "Menu",
+      "kind": "nav",
+      "description": "Menu texte, page courante soulignée à l'accent.",
+      "html": "<nav class=\"ds-menu\" aria-label=\"Menu\"><a href=\"#\" aria-current=\"page\">Accueil</a><a href=\"#\">Prestations</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-menu{display:flex;flex-wrap:wrap;gap:1rem;font:.9rem sans-serif}.ds-menu a{color:#3d4650;text-decoration:none}.ds-menu a:hover,.ds-menu a:focus-visible,.ds-menu a[aria-current]{color:#05131d;text-decoration:underline #fe8a18 .125rem;text-underline-offset:.3em}"
+    },
+    {
+      "name": "Titre de page",
+      "kind": "custom",
+      "description": "Titre souligné à la couleur de la section.",
+      "html": "<h1 class=\"ds-title\">Réalisations</h1>",
+      "css": ".ds-title{margin:0;font:800 3rem 'Bricolage Grotesque', sans-serif;letter-spacing:-.02em;color:#05131d;text-decoration:underline #27ae60 .35rem;text-underline-offset:.5rem}"
+    },
+    {
+      "name": "Monogramme",
+      "kind": "custom",
+      "description": "Tuile « dE », commune à toute la famille.",
+      "html": "<svg class=\"ds-logo\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"douzeEnsemble\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#14110f\"/><text x=\"32\" y=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"34\" font-weight=\"800\" letter-spacing=\"-1.5\" text-anchor=\"middle\" fill=\"#fffdf9\">d<tspan fill=\"#fe8a18\">E</tspan></text></svg>",
+      "css": ".ds-logo{width:2.25rem;height:2.25rem;border-radius:.5rem;box-shadow:0 0 0 1px #d5d8dc}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Le classeur à onglets",
+    "overview": "Un même classeur sobre, et un intercalaire de couleur pour chaque rubrique. La page est neutre, claire ou sombre ; la couleur ne vient que de l'onglet où l'on se trouve : soulignement du titre, filet en tête de carte, légère teinte du fond de carte. On sait où l'on est sans que la page change de forme.\n\nLes titres ont du caractère (Bricolage Grotesque, très gras), le texte courant reste dans la police du système. Les surfaces sont plates au repos. Quelques objets se manipulent, comme la carte de visite qu'on fait tourner et le ticket de partage posé de travers : ce sont les seules fantaisies, et aucune ne gêne la lecture.\n\nLa famille ne doit jamais ressembler à un gabarit SaaS, à un site d'agence tape-à-l'œil, à une application enfantine ou à un outil administratif.\n\n**Famille.** Chaque application est un intercalaire du même classeur. Elle reprend : le monogramme « dE », les neutres, les titres en Bricolage Grotesque et le texte en police système, la carte à filet de couleur, le bouton pilule, les réglages de thème et d'accessibilité. Elle choisit un seul accent qui lui est propre. L'orange de marque reste au monogramme et à douzeensemble.fr. Les accents attribués sont listés dans Colors. Une exception : JourAJour garde ses cartes en relief, sans filet.",
+    "keyCharacteristics": [
+      "Fond neutre, couleur par intercalaire.",
+      "Cartes teintées à filet supérieur, plates au repos.",
+      "Titres très gras, texte courant discret.",
+      "Thème Auto / Clair / Sombre et contraste élevé sur chaque page."
+    ],
+    "rules": [
+      {
+        "name": "The Un Seul Onglet Rule",
+        "body": "Une page ou une application a un accent, pas deux. La rotation des intercalaires de grille est réservée aux listes de cartes du site.",
+        "section": "colors"
+      },
+      {
+        "name": "The Encre Lisible Rule",
+        "body": "La teinte vive ne porte jamais de texte sur fond clair. Le texte coloré prend l'encre : au moins 4,5:1, et 7:1 en contraste élevé.",
+        "section": "colors"
+      },
+      {
+        "name": "The Couleur Jamais Seule Rule",
+        "body": "La couleur accompagne un titre, un libellé ou un numéro, elle ne les remplace pas.",
+        "section": "colors"
+      },
+      {
+        "name": "The Deux Voix Rule",
+        "body": "Bricolage Grotesque pour les titres, l'accroche et les numéros. Jamais pour un paragraphe, un bouton ou un menu.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rem Rule",
+        "body": "Toute taille suit le rem, pour que « Texte plus grand » (125 %) agrandisse tout.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lever Si Cliquable Rule",
+        "body": "Seule une carte qui est un lien en entier se lève. Une carte de texte change de bordure et prend l'ombre, sans bouger, pour ne pas passer pour un bouton.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** laisser le fond neutre et mettre la couleur sur l'onglet : soulignement, filet, teinte de carte.",
+      "**Do** donner à chaque application l'accent qui lui est attribué, et lui seul.",
+      "**Do** déclarer chaque couleur en `light-dark()` et prévoir sa valeur de contraste élevé.",
+      "**Do** offrir thème Auto / Clair / Sombre, texte plus grand, contraste élevé et animations réduites.",
+      "**Do** couper le mouvement sous `prefers-reduced-motion` et sous le réglage du site.",
+      "**Do** donner au focus clavier le même effet qu'au survol, et au moins 24px à toute cible (44px pour les boutons).",
+      "**Do** auto-héberger la police de titres."
+    ],
+    "donts": [
+      "**Don't** faire un gabarit SaaS : dégradés violets, verre dépoli, grands chiffres, discours marketing.",
+      "**Don't** faire un site d'agence tape-à-l'œil : animations plein écran, défilement détourné, effets avant le contenu.",
+      "**Don't** faire une application enfantine : mascottes, emojis partout, gamification.",
+      "**Don't** faire un outil administratif : gris partout, tableaux serrés, ton froid.",
+      "**Don't** donner à une application l'orange de marque comme accent.",
+      "**Don't** reprendre ailleurs la version à 20 % d'opacité : c'est une exception du pied de page."
+    ]
+  }
+}
