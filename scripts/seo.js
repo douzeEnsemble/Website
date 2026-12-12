@@ -21,11 +21,6 @@ export const SEO = {
     description:
       'Sites et applications sur mesure, conseil en communication numérique, maintenance et gestion de sites : les prestations de douzeEnsemble.',
   },
-  [join('tarifs-cigale-7294', 'index.html')]: {
-    title: 'Tarifs – sites et applications à Aix-en-Provence · douzeEnsemble',
-    description:
-      'Adresse, hébergement, données et taille du projet : les tarifs indicatifs de douzeEnsemble pour un site ou une application, à composer à la carte.',
-  },
   [join('points-forts', 'index.html')]: {
     title: 'Points forts · douzeEnsemble',
     description:
@@ -180,9 +175,6 @@ export function jsonLd(file, langue = LANGUE_PAR_DEFAUT, env = {}) {
   };
 }
 
-// Pages sans aucun lien depuis le site : ni plan du site, ni indexation.
-export const PAGES_CACHEES = [join('tarifs-cigale-7294', 'index.html')];
-
 // Balises d'en-tête d'une page : description, adresse canonique, aperçu Open
 // Graph (LinkedIn, WhatsApp, Facebook…) et carte Twitter, icônes, données
 // structurées.
@@ -200,10 +192,7 @@ export function seoHtml(file, langue = LANGUE_PAR_DEFAUT, env = {}) {
     ),
     `<link rel="alternate" hreflang="x-default" href="${pageUrl(file)}">`,
   ].join('\n    ');
-  const robots = PAGES_CACHEES.includes(file)
-    ? '\n    <meta name="robots" content="noindex">'
-    : '';
-  return `<meta name="description" content="${contenu}">${robots}
+  return `<meta name="description" content="${contenu}">
     <link rel="canonical" href="${url}">
     ${alternates}
     <meta property="og:type" content="website">
@@ -231,7 +220,6 @@ export function injectSeo(html, file, langue = LANGUE_PAR_DEFAUT, env = {}) {
 // (`dates`) et les versions de la page dans les autres langues (plus `x-default`, le français).
 export function sitemapXml(dates = {}) {
   const urls = Object.keys(SEO)
-    .filter((file) => !PAGES_CACHEES.includes(file))
     .flatMap((file) =>
       LANGUES.map((langue) => {
         const lastmod = dates[file] ? `<lastmod>${dates[file]}</lastmod>` : '';

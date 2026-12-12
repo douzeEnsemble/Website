@@ -7,11 +7,9 @@ export const BODY_OUVRANT = '<body>';
 const ACCUEIL = 'accueil';
 
 // Dossier de la page → section dont elle prend la couleur. Les pages de
-// présentation de la personne (points forts et faibles, parcours) suivent « À propos »,
-// les tarifs suivent les prestations.
+// présentation de la personne (points forts et faibles, parcours) suivent « À propos ».
 const SECTIONS = {
   prestations: 'prestations',
-  'tarifs-cigale-7294': 'prestations',
   realisations: 'realisations',
   contact: 'contact',
   carte: 'carte',
