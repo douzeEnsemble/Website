@@ -93,6 +93,10 @@ components:
     textColor: "{colors.texte}"
     rounded: "{rounded.pill}"
     padding: "0.45em 1.1em"
+  bouton-principal:
+    textColor: "{colors.fond}"
+    rounded: "{rounded.pill}"
+    padding: "0.6em 1.1em"
   carte-intercalaire:
     textColor: "{colors.texte}"
     rounded: "{rounded.md}"
@@ -126,7 +130,7 @@ Les titres ont du caractère (Bricolage Grotesque, très gras), le texte courant
 
 La famille ne doit jamais ressembler à un gabarit SaaS, à un site d'agence tape-à-l'œil, à une application enfantine ou à un outil administratif.
 
-**Famille.** Chaque application est un intercalaire du même classeur. Elle reprend : le monogramme « dE », les neutres, les titres en Bricolage Grotesque et le texte en police système, la carte à filet de couleur, le bouton pilule, les réglages de thème et d'accessibilité. Elle choisit un seul accent qui lui est propre. L'orange de marque reste au monogramme et à douzeensemble.fr. Les accents attribués sont listés dans Colors. Une exception : JourAJour garde ses cartes en relief, sans filet.
+**Famille.** Chaque application est un intercalaire du même classeur. Elle reprend : le monogramme « dE », les neutres, les titres en Bricolage Grotesque et le texte en police système, la carte à filet de couleur, le bouton pilule (rempli pour l'action principale), les réglages de thème et d'accessibilité. Elle choisit un seul accent qui lui est propre. L'orange de marque reste au monogramme et à douzeensemble.fr. Les accents attribués sont listés dans Colors. Une exception : JourAJour garde ses cartes en relief, sans filet.
 
 **Key Characteristics:**
 - Fond neutre, couleur par intercalaire.
@@ -234,11 +238,12 @@ Des coins adoucis, à quatre tailles : petit pour les champs, images et monogram
 ## Components
 
 ### Buttons
-Des pilules au trait franc, sans remplissage au repos.
+Des pilules au trait franc. En contour par défaut, remplies pour l'action principale d'un écran d'application.
+- **Action principale** (applications) : « Ajouter », « Créer », « Valider ». Fond à l'encre de l'accent, texte sur fond (blanc le jour, presque noir la nuit). Survol et focus : fond mêlé à 15 % de la couleur du texte. Anneau de focus décalé de 2px.
 - **Pilule** : contour 2px (orange de marque pour l'appel « Un projet ? Parlons-en »), texte gras. Survol et focus : fond teinté à 18 % de la couleur du texte.
 - **Rond** : thème, accessibilité, partage. 44px, contour bordure, fond surface ; la bordure passe à l'accent au survol et au focus.
 - **Appel collé** : la même pilule en plus grand (1.3rem), sur un dégradé vers le fond.
-- **Ticket de partage** : la seule pilule pleine (texte sur fond inversé).
+- **Ticket de partage** : la pilule pleine du site (texte sur fond inversé). Les appels du site restent en contour : ce sont des liens, pas des actions.
 
 ### Chips
 - **Pastille** : fond teinté à 18 % ou 22 % de l'intercalaire, texte normal, non interactive.
@@ -272,6 +277,7 @@ Axe central de 2px, pastille ronde numérotée en chiffres romains, cartes à ga
 
 ### Do:
 - **Do** laisser le fond neutre et mettre la couleur sur l'onglet : soulignement, filet, teinte de carte.
+- **Do** remplir à l'accent l'action principale de chaque écran d'application, et elle seule ; les autres actions restent en contour.
 - **Do** donner à chaque application l'accent qui lui est attribué, et lui seul.
 - **Do** déclarer chaque couleur en `light-dark()` et prévoir sa valeur de contraste élevé.
 - **Do** offrir thème Auto / Clair / Sombre, texte plus grand, contraste élevé et animations réduites.

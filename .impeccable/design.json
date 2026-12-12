@@ -669,6 +669,14 @@
       "refersTo": "bouton-pilule"
     },
     {
+      "name": "Action principale",
+      "kind": "button",
+      "description": "Action principale d'un écran d'application, remplie à l'accent.",
+      "html": "<button class=\"ds-main\" type=\"button\">Créer</button>",
+      "css": ".ds-main{padding:.6em 1.1em;border:.125rem solid #1a7a49;border-radius:2rem;background:#1a7a49;color:#fff;font:700 1rem sans-serif;cursor:pointer;transition:background-color .2s}.ds-main:hover,.ds-main:focus-visible{background:color-mix(in srgb,#1a7a49 85%,#05131d)}.ds-main:focus-visible{outline:2px solid #1a7a49;outline-offset:2px}",
+      "refersTo": "bouton-principal"
+    },
+    {
       "name": "Carte intercalaire cliquable",
       "kind": "card",
       "description": "Carte entièrement cliquable : se lève au survol et au focus.",
@@ -724,7 +732,7 @@
   ],
   "narrative": {
     "northStar": "Le classeur à onglets",
-    "overview": "Un même classeur sobre, et un intercalaire de couleur pour chaque rubrique. La page est neutre, claire ou sombre ; la couleur ne vient que de l'onglet où l'on se trouve : soulignement du titre, filet en tête de carte, légère teinte du fond de carte. On sait où l'on est sans que la page change de forme.\n\nLes titres ont du caractère (Bricolage Grotesque, très gras), le texte courant reste dans la police du système. Les surfaces sont plates au repos. Quelques objets se manipulent, comme la carte de visite qu'on fait tourner et le ticket de partage posé de travers : ce sont les seules fantaisies, et aucune ne gêne la lecture.\n\nLa famille ne doit jamais ressembler à un gabarit SaaS, à un site d'agence tape-à-l'œil, à une application enfantine ou à un outil administratif.\n\n**Famille.** Chaque application est un intercalaire du même classeur. Elle reprend : le monogramme « dE », les neutres, les titres en Bricolage Grotesque et le texte en police système, la carte à filet de couleur, le bouton pilule, les réglages de thème et d'accessibilité. Elle choisit un seul accent qui lui est propre. L'orange de marque reste au monogramme et à douzeensemble.fr. Les accents attribués sont listés dans Colors. Une exception : JourAJour garde ses cartes en relief, sans filet.",
+    "overview": "Un même classeur sobre, et un intercalaire de couleur pour chaque rubrique. La page est neutre, claire ou sombre ; la couleur ne vient que de l'onglet où l'on se trouve : soulignement du titre, filet en tête de carte, légère teinte du fond de carte. On sait où l'on est sans que la page change de forme.\n\nLes titres ont du caractère (Bricolage Grotesque, très gras), le texte courant reste dans la police du système. Les surfaces sont plates au repos. Quelques objets se manipulent, comme la carte de visite qu'on fait tourner et le ticket de partage posé de travers : ce sont les seules fantaisies, et aucune ne gêne la lecture.\n\nLa famille ne doit jamais ressembler à un gabarit SaaS, à un site d'agence tape-à-l'œil, à une application enfantine ou à un outil administratif.\n\n**Famille.** Chaque application est un intercalaire du même classeur. Elle reprend : le monogramme « dE », les neutres, les titres en Bricolage Grotesque et le texte en police système, la carte à filet de couleur, le bouton pilule (rempli pour l'action principale), les réglages de thème et d'accessibilité. Elle choisit un seul accent qui lui est propre. L'orange de marque reste au monogramme et à douzeensemble.fr. Les accents attribués sont listés dans Colors. Une exception : JourAJour garde ses cartes en relief, sans filet.",
     "keyCharacteristics": [
       "Fond neutre, couleur par intercalaire.",
       "Cartes teintées à filet supérieur, plates au repos.",
@@ -765,6 +773,7 @@
     ],
     "dos": [
       "**Do** laisser le fond neutre et mettre la couleur sur l'onglet : soulignement, filet, teinte de carte.",
+      "**Do** remplir à l'accent l'action principale de chaque écran d'application, et elle seule ; les autres actions restent en contour.",
       "**Do** donner à chaque application l'accent qui lui est attribué, et lui seul.",
       "**Do** déclarer chaque couleur en `light-dark()` et prévoir sa valeur de contraste élevé.",
       "**Do** offrir thème Auto / Clair / Sombre, texte plus grand, contraste élevé et animations réduites.",
