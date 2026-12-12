@@ -1,8 +1,7 @@
 // Préférences d'affichage (A11Y-11) : thème Auto / Clair / Sombre et trois
 // réglages d'accessibilité, mémorisés dans le navigateur et appliqués par des
-// attributs sur <html> que lit style.css. Le HTML (groupe de boutons et
-// dialogue) est écrit à la construction par scripts/preferences.js, qui porte
-// aussi, traduits, les libellés du bouton de thème (`data-label-*`).
+// attributs sur <html> que lit style.css. Le HTML (bouton et
+// dialogue) est écrit à la construction par scripts/preferences.js,
 export const STORAGE_KEY = 'douzeensemble:preferences';
 export const THEMES = ['auto', 'light', 'dark'];
 export const REDUCE_MOTION_ATTRIBUTE = 'data-reduce-motion';
@@ -37,10 +36,6 @@ export function savePreferences(storage, preferences) {
   }
 }
 
-export function nextTheme(theme) {
-  return THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length];
-}
-
 // « Auto » n'écrit aucun attribut : le thème du système s'applique.
 export function applyPreferences(root, preferences) {
   if (preferences.theme === 'auto') {
@@ -54,39 +49,30 @@ export function applyPreferences(root, preferences) {
 }
 
 export function init(win, doc) {
-  const group = doc.querySelector('.preferences');
-  if (!group) {
+  const button = doc.querySelector('.preferences-ouvrir');
+  if (!button) {
     return;
   }
   const root = doc.documentElement;
-  const themeButton = group.querySelector('.preferences-theme');
   const dialog = doc.querySelector('.preferences-dialogue');
   const preferences = readPreferences(win.localStorage);
 
-  const showTheme = () => {
-    themeButton.dataset.theme = preferences.theme;
-    themeButton.setAttribute(
-      'aria-label',
-      themeButton.getAttribute(`data-label-${preferences.theme}`),
-    );
-  };
   const update = () => {
     applyPreferences(root, preferences);
     savePreferences(win.localStorage, preferences);
   };
 
   applyPreferences(root, preferences);
-  showTheme();
 
-  themeButton.addEventListener('click', () => {
-    preferences.theme = nextTheme(preferences.theme);
-    showTheme();
-    update();
-  });
+  button.addEventListener('click', () => dialog.showModal());
 
-  group
-    .querySelector('.preferences-accessibilite')
-    .addEventListener('click', () => dialog.showModal());
+  for (const radio of dialog.querySelectorAll('input[data-theme-choix]')) {
+    radio.checked = radio.value === preferences.theme;
+    radio.addEventListener('change', () => {
+      preferences.theme = radio.value;
+      update();
+    });
+  }
 
   for (const box of dialog.querySelectorAll('input[data-preference]')) {
     box.checked = preferences[box.dataset.preference];

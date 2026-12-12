@@ -175,7 +175,7 @@ test('la page introuvable a le logo, sans bouton de partage', async ({ page }) =
   await expect(page.locator('a.logo')).toHaveAttribute('href', '/');
   await expect(page.locator('main [lang="en"] a')).toHaveAttribute('href', '/en/');
   await expect(page.locator('.partage-ouvrir')).toHaveCount(0);
-  await expect(page.getByRole('group', { name: 'Préférences d’affichage' }).getByRole('button')).toHaveCount(2);
+  await expect(page.getByRole('button', { name: 'Apparence et accessibilité' })).toBeVisible();
 });
 
 test('reflow à 320 px sur la page introuvable', async ({ page }) => {
@@ -191,44 +191,49 @@ test('reflow à 320 px sur la page introuvable', async ({ page }) => {
 const REGLAGES = [
   ['Texte plus grand', 'data-large-text'],
   ['Contraste élevé', 'data-high-contrast'],
-  ['Animations réduites', 'data-reduce-motion'],
+  ['Réduire les animations', 'data-reduce-motion'],
 ];
 
 test.describe('préférences d’affichage', () => {
-  test('le groupe précède le menu, en bas à droite, avec des cibles de 44 px', async ({ page }) => {
+  test('le bouton précède le menu, en haut à droite, avec une cible de 44 px', async ({ page }) => {
     await page.goto('/');
-    const premier = await page.evaluate(() => document.body.firstElementChild.className);
-    expect(premier).toBe('preferences');
-    const boutons = page.getByRole('group', { name: 'Préférences d’affichage' }).getByRole('button');
-    // thème, accessibilité, partage
-    await expect(boutons).toHaveCount(3);
+    const premier = await page.evaluate(() => document.body.firstElementChild.getAttribute('aria-label'));
+    expect(premier).toBe('Apparence et accessibilité');
     const { width, height } = page.viewportSize();
-    for (const bouton of await boutons.all()) {
-      const box = await bouton.boundingBox();
-      expect(box.width).toBeGreaterThanOrEqual(44);
-      expect(box.height).toBeGreaterThanOrEqual(44);
-      expect(box.x + box.width).toBeGreaterThan(width / 2);
-      expect(box.y + box.height).toBeGreaterThan(height / 2);
+    const bouton = page.getByRole('button', { name: 'Apparence et accessibilité' });
+    const box = await bouton.boundingBox();
+    expect(box.width).toBeGreaterThanOrEqual(44);
+    expect(box.height).toBeGreaterThanOrEqual(44);
+    expect(box.x + box.width / 2).toBeGreaterThan(width / 2);
+    expect(box.y + box.height).toBeLessThan(height / 4);
+    // Rien du menu ne passe dessous.
+    for (const lien of await page.locator('.menu a:visible, .menu-bouton:visible').all()) {
+      const autre = await lien.boundingBox();
+      expect(autre.x + autre.width <= box.x || autre.y >= box.y + box.height).toBe(true);
     }
+    // Le partage reste en bas à droite.
+    const partage = await page.getByRole('button', { name: 'Partager cette page' }).boundingBox();
+    expect(partage.y).toBeGreaterThan(height / 2);
     await page.keyboard.press('Tab');
-    await expect(page.getByRole('button', { name: /^Thème/ })).toBeFocused();
+    await expect(bouton).toBeFocused();
   });
 
-  test('le thème tourne Auto, Clair, Sombre et se garde au rechargement', async ({ page }) => {
+  test('le thème se choisit et se garde au rechargement', async ({ page }) => {
     await page.goto('/');
     const racine = page.locator('html');
-    const bouton = page.getByRole('button', { name: /^Thème/ });
-    await expect(bouton).toHaveAccessibleName('Thème : automatique');
-    await bouton.click();
+    const ouvrir = page.getByRole('button', { name: 'Apparence et accessibilité' });
+    await ouvrir.click();
+    await expect(page.getByRole('radio', { name: 'Auto' })).toBeChecked();
+    await page.getByRole('radio', { name: 'Clair' }).check();
     await expect(racine).toHaveAttribute('data-theme', 'light');
-    await expect(bouton).toHaveAccessibleName('Thème : clair');
     expect(await violations(page)).toEqual([]);
-    await bouton.click();
+    await page.getByRole('radio', { name: 'Sombre' }).check();
     await expect(racine).toHaveAttribute('data-theme', 'dark');
     expect(await violations(page)).toEqual([]);
     await page.reload();
     await expect(racine).toHaveAttribute('data-theme', 'dark');
-    await page.getByRole('button', { name: /^Thème/ }).click();
+    await ouvrir.click();
+    await page.getByRole('radio', { name: 'Auto' }).check();
     await expect(racine).not.toHaveAttribute('data-theme');
   });
 
@@ -238,8 +243,8 @@ test.describe('préférences d’affichage', () => {
     const francais = !/^\/(en|mrs)\//.test(chemin);
     (francais ? test : test.skip)(`chaque réglage passe axe sur ${nom}`, async ({ page }) => {
       await page.goto(chemin);
-      await page.getByRole('button', { name: 'Accessibilité' }).click();
-      const dialogue = page.getByRole('dialog', { name: 'Accessibilité' });
+      await page.getByRole('button', { name: 'Apparence et accessibilité' }).click();
+      const dialogue = page.getByRole('dialog', { name: 'Apparence et accessibilité' });
       await expect(dialogue).toBeVisible();
       for (const [libelle, attribut] of REGLAGES) {
         await dialogue.getByLabel(libelle).check();
@@ -248,7 +253,7 @@ test.describe('préférences d’affichage', () => {
       }
       await page.keyboard.press('Escape');
       await expect(dialogue).toBeHidden();
-      await expect(page.getByRole('button', { name: 'Accessibilité' })).toBeFocused();
+      await expect(page.getByRole('button', { name: 'Apparence et accessibilité' })).toBeFocused();
       // réglages mémorisés
       await page.reload();
       for (const [, attribut] of REGLAGES) {

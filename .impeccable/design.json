@@ -703,8 +703,8 @@
     {
       "name": "Bouton rond",
       "kind": "button",
-      "description": "Préférences d'affichage, 44px.",
-      "html": "<button class=\"ds-round\" type=\"button\" aria-label=\"Accessibilité\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"4.5\" r=\"1.5\"/><path d=\"M5 8.5l7 1.5 7-1.5M12 10v4.5M9 21l3-6.5 3 6.5\"/></svg></button>",
+      "description": "Apparence et accessibilité, en haut à droite, 44px.",
+      "html": "<button class=\"ds-round\" type=\"button\" aria-label=\"Apparence et accessibilité\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3a9 9 0 0 1 0 18z\" fill=\"currentColor\"/></svg></button>",
       "css": ".ds-round{display:flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border:.125rem solid #d5d8dc;border-radius:50%;background:#fff;color:#05131d;cursor:pointer}.ds-round svg{width:1.4rem;height:1.4rem}.ds-round:hover,.ds-round:focus-visible{border-color:#b85c00}",
       "refersTo": "bouton-rond"
     },

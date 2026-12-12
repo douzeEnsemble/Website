@@ -6,6 +6,6 @@ it('active les préférences d’affichage au chargement de la page', async () =
   const dialog = document.querySelector('dialog');
   dialog.showModal = vi.fn();
   await import('../js/preferences-main.js');
-  document.querySelector('.preferences-accessibilite').click();
+  document.querySelector('.preferences-ouvrir').click();
   expect(dialog.showModal).toHaveBeenCalledTimes(1);
 });
