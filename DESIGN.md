@@ -39,6 +39,7 @@ colors:
   app-moremobsheads: "#546478"
   app-demo: "#a23a9a"
   app-jourajour: "#3f4bd8"
+  app-devinequoi: "#c58a00"
   encre-monogramme: "#14110f"
   papier-monogramme: "#fffdf9"
 typography:
@@ -167,8 +168,9 @@ La teinte vive (jetons `app-*`) sert aux traits, filets et fonds teintés ; le t
 | MoreMobsHeadsChecklist | Ardoise (app-moremobsheads) | `#546478` | `#828e9c` | `#445161` | `#aab2bc` |
 | Demo | Prune (app-demo) | `#a23a9a` | `#bd73b7` | `#7e2d78` | `#d2a0cf` |
 | JourAJour | Indigo (app-jourajour) | `#3f4bd8` | `#8f99ff` | `#353fb5` | `#a5aaed` |
+| DevineQuoi | Ocre (app-devinequoi) | `#8a5d00` | `#c58a00` | `#6c4900` | `#d5ab47` |
 
-Pokenini n'a pas d'accent attribué. Les paires proches (DansMaHotte et MineCarte, PlusUn et JourAJour) se distinguent par le nom, pas par la couleur seule.
+Pokenini n'a pas d'accent attribué. Les paires proches (DansMaHotte et MineCarte, PlusUn et JourAJour) se distinguent par le nom, pas par la couleur seule. L'ocre de DevineQuoi reste distinct de l'orange de marque (réservé au monogramme) : plus jaune et plus sombre.
 
 ### Tertiary
 - **Intercalaires de grille** (orange-marque, intercalaire-bleu, intercalaire-vert, intercalaire-rose) : rotation de couleur entre cartes voisines, pour les distinguer. Ils ne disent pas où l'on se trouve.
