@@ -455,6 +455,50 @@ export const TEXTES_EN = {
     'Pokenini, a tracker for your Pokémon collection with albums, elections and small games: features and screenshots.',
   'Quine, un bingo à grilles personnalisées avec détection automatique du bingo : fonctionnalités et captures d’écran.':
     'Quine, a bingo with custom grids and automatic bingo detection: features and screenshots.',
+  'Un quiz ou un sondage par QR code : les joueurs répondent, l’organisateur dévoile les résultats.':
+    'A quiz or a poll by QR code: players answer, the organizer reveals the results.',
+  'Un quiz ou un sondage par QR code : un code posé près de chaque objet, des joueurs qui répondent depuis leur téléphone et un organisateur qui dévoile les résultats quand il le décide.':
+    'A quiz or a poll by QR code: a code next to each object, players answering from their phones and an organizer who reveals the results when they decide to.',
+  'Un QR code par question':
+    'One QR code per question',
+  'L’organisateur prépare ses questions : un quiz avec une bonne réponse, ou un sondage sans bonne réponse. Chaque question reçoit son lien et son QR code, à imprimer et à poser près de l’objet à deviner.':
+    'The organizer prepares the questions: a quiz with one right answer, or a poll with none. Each question gets its own link and QR code, to print and place next to the object to guess.',
+  'Une question posée à un joueur : « Quel est l’objet posé sur le banc de la place ? » et ses trois réponses':
+    'A question put to a player: “What is the object on the bench in the square?” and its three answers',
+  'Chacun répond sur son téléphone':
+    'Everyone answers on their phone',
+  'Le joueur scanne le code, choisit un pseudo une seule fois sur son appareil, puis répond. La réponse est définitive : il voit seulement quelle part des joueurs a répondu comme lui.':
+    'The player scans the code, picks a nickname once on their device, then answers. The answer is final: they only see what share of the players answered like them.',
+  'Après sa réponse, le joueur lit : « 75 % des joueurs ont répondu comme toi »':
+    'After answering, the player reads: “75% of the players answered like you”',
+  'Le dévoilement, quand l’organisateur le décide':
+    'The reveal, when the organizer decides',
+  'Question par question, l’organisateur dévoile la bonne réponse et la répartition des votes. Les appareils ouverts, et ceux qui ont accepté les notifications pour ce jeu, sont prévenus.':
+    'Question by question, the organizer reveals the right answer and how the votes were split. Open devices, and those that accepted notifications for this game, are told.',
+  'Résultat dévoilé : la bonne réponse, la réponse du joueur et la répartition des votes':
+    'Result revealed: the right answer, the player’s answer and how the votes were split',
+  'Un classement sur demande':
+    'A leaderboard on request',
+  'Le classement reste caché tant que l’organisateur ne l’ouvre pas. Chaque joueur retrouve son score et la liste des questions, répondues ou non.':
+    'The leaderboard stays hidden until the organizer opens it. Each player sees their score and the list of questions, answered or not.',
+  'La vue d’ensemble d’un joueur : son score, les questions de la partie et leur état':
+    'A player’s overview: their score, the questions of the game and their status',
+  'Plusieurs joueurs sur un même appareil':
+    'Several players on one device',
+  'On peut changer de joueur et rejouer depuis le même téléphone, pratique pour les enfants qui n’en ont pas.':
+    'You can switch player and play again from the same phone, handy for children who do not have one.',
+  'Sans compte, sans trace durable':
+    'No account, no lasting trace',
+  'Aucun compte : une partie se retrouve par son code, et l’organisateur par son lien personnel. Les parties disparaissent trente jours après leur dernière activité.':
+    'No account: a game is found by its code, and the organizer by their personal link. Games disappear thirty days after their last activity.',
+  'Préparation d’une partie sur ordinateur : titre, questions et réponses':
+    'Preparing a game on a computer: title, questions and answers',
+  'Suivi des réponses sur ordinateur : répartition des votes et joueurs de la partie':
+    'Following the answers on a computer: how the votes are split and the players of the game',
+  'La planche de QR codes à imprimer : un code pour rejoindre la partie et un par question':
+    'The sheet of QR codes to print: one code to join the game and one per question',
+  'DevineQuoi, un quiz ou un sondage par QR code avec dévoilement des résultats par l’organisateur : fonctionnalités et captures d’écran.':
+    'DevineQuoi, a quiz or a poll by QR code where the organizer reveals the results: features and screenshots.',
 
   // Contact et carte de visite
   'Carte de visite. Flèches gauche et droite pour la faire tourner, Entrée pour la retourner.':

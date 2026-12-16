@@ -126,6 +126,7 @@ describe('PAGES', () => {
       join('realisations', 'moremobsheadschecklist', 'index.html'),
       join('realisations', 'pokenini', 'index.html'),
       join('realisations', 'quine', 'index.html'),
+      join('realisations', 'devinequoi', 'index.html'),
       join('qui-suis-je', 'index.html'),
       join('carte', 'index.html'),
       join('apropos', 'index.html'),
@@ -144,6 +145,7 @@ describe('PAGES', () => {
       'moremobsheadschecklist',
       'pokenini',
       'quine',
+      'devinequoi',
     ]);
     const liste = readFileSync(REALISATIONS_PAGE, 'utf8');
     for (const nom of DETAILS) {

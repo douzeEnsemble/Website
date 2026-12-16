@@ -44,6 +44,7 @@ const pagesFrancaises = [
   { nom: 'MoreMobsHeadsChecklist', chemin: '/realisations/moremobsheadschecklist/' },
   { nom: 'Pokenini', chemin: '/realisations/pokenini/' },
   { nom: 'Quine', chemin: '/realisations/quine/' },
+  { nom: 'DevineQuoi', chemin: '/realisations/devinequoi/' },
   { nom: 'qui suis-je', chemin: '/qui-suis-je/' },
   { nom: 'contact', chemin: '/contact/' },
   { nom: 'carte de visite', chemin: '/carte/' },

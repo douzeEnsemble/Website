@@ -455,6 +455,50 @@ export const TEXTES_MRS = {
     'Pokenini, le suivi de ta collection de Pokémon avec des albums, des élections et des petits jeux : les fonctionnalités et les photos d’écran.',
   'Quine, un bingo à grilles personnalisées avec détection automatique du bingo : fonctionnalités et captures d’écran.':
     'Quine, un bingo à grilles personnalisées avec détection automatique du bingo : les fonctionnalités et les photos d’écran.',
+  'Un quiz ou un sondage par QR code : les joueurs répondent, l’organisateur dévoile les résultats.':
+    'Un quiz ou un sondage par QR code : les joueurs répondent, l’organisateur dévoile les résultats.',
+  'Un quiz ou un sondage par QR code : un code posé près de chaque objet, des joueurs qui répondent depuis leur téléphone et un organisateur qui dévoile les résultats quand il le décide.':
+    'Un quiz ou un sondage par QR code : un code posé près de chaque objet, des joueurs qui répondent depuis leur téléphone et un organisateur qui dévoile les résultats quand il veut, té.',
+  'Un QR code par question':
+    'Un QR code par question',
+  'L’organisateur prépare ses questions : un quiz avec une bonne réponse, ou un sondage sans bonne réponse. Chaque question reçoit son lien et son QR code, à imprimer et à poser près de l’objet à deviner.':
+    'L’organisateur prépare ses questions : un quiz avec une bonne réponse, ou un sondage sans bonne réponse. Chaque question a son lien et son QR code, à imprimer et à poser près de l’objet à deviner.',
+  'Une question posée à un joueur : « Quel est l’objet posé sur le banc de la place ? » et ses trois réponses':
+    'Une question posée à un joueur : « Quel est l’objet posé sur le banc de la place ? » et ses trois réponses',
+  'Chacun répond sur son téléphone':
+    'Chacun répond sur son téléphone',
+  'Le joueur scanne le code, choisit un pseudo une seule fois sur son appareil, puis répond. La réponse est définitive : il voit seulement quelle part des joueurs a répondu comme lui.':
+    'Le joueur scanne le code, choisit un pseudo une seule fois sur son appareil, puis répond. La réponse est définitive : il voit seulement quelle part des joueurs a répondu comme lui.',
+  'Après sa réponse, le joueur lit : « 75 % des joueurs ont répondu comme toi »':
+    'Après sa réponse, le joueur lit : « 75 % des joueurs ont répondu comme toi »',
+  'Le dévoilement, quand l’organisateur le décide':
+    'Le dévoilement, quand l’organisateur le décide',
+  'Question par question, l’organisateur dévoile la bonne réponse et la répartition des votes. Les appareils ouverts, et ceux qui ont accepté les notifications pour ce jeu, sont prévenus.':
+    'Question par question, l’organisateur dévoile la bonne réponse et la répartition des votes. Les appareils ouverts, et ceux qui ont accepté les notifications pour ce jeu, sont prévenus.',
+  'Résultat dévoilé : la bonne réponse, la réponse du joueur et la répartition des votes':
+    'Résultat dévoilé : la bonne réponse, la réponse du joueur et la répartition des votes',
+  'Un classement sur demande':
+    'Un classement quand on veut',
+  'Le classement reste caché tant que l’organisateur ne l’ouvre pas. Chaque joueur retrouve son score et la liste des questions, répondues ou non.':
+    'Le classement reste caché tant que l’organisateur ne l’ouvre pas. Chaque joueur retrouve son score et la liste des questions, répondues ou pas.',
+  'La vue d’ensemble d’un joueur : son score, les questions de la partie et leur état':
+    'La vue d’ensemble d’un joueur : son score, les questions de la partie et leur état',
+  'Plusieurs joueurs sur un même appareil':
+    'Plusieurs joueurs sur le même appareil',
+  'On peut changer de joueur et rejouer depuis le même téléphone, pratique pour les enfants qui n’en ont pas.':
+    'On peut changer de joueur et rejouer depuis le même téléphone, pratique pour les enfants qui n’en ont pas.',
+  'Sans compte, sans trace durable':
+    'Sans compte, sans trace qui dure',
+  'Aucun compte : une partie se retrouve par son code, et l’organisateur par son lien personnel. Les parties disparaissent trente jours après leur dernière activité.':
+    'Aucun compte : une partie se retrouve par son code, et l’organisateur par son lien perso. Les parties disparaissent trente jours après leur dernière activité.',
+  'Préparation d’une partie sur ordinateur : titre, questions et réponses':
+    'Préparation d’une partie sur ordinateur : titre, questions et réponses',
+  'Suivi des réponses sur ordinateur : répartition des votes et joueurs de la partie':
+    'Suivi des réponses sur ordinateur : répartition des votes et joueurs de la partie',
+  'La planche de QR codes à imprimer : un code pour rejoindre la partie et un par question':
+    'La planche de QR codes à imprimer : un code pour rejoindre la partie et un par question',
+  'DevineQuoi, un quiz ou un sondage par QR code avec dévoilement des résultats par l’organisateur : fonctionnalités et captures d’écran.':
+    'DevineQuoi, un quiz ou un sondage par QR code avec dévoilement des résultats par l’organisateur : les fonctionnalités et les photos d’écran.',
 
   // Contact et carte de visite
   'Carte de visite. Flèches gauche et droite pour la faire tourner, Entrée pour la retourner.':

@@ -46,6 +46,7 @@ export const DETAILS = [
   'moremobsheadschecklist',
   'pokenini',
   'quine',
+  'devinequoi',
 ];
 export const DETAIL_PAGES = DETAILS.map((nom) =>
   join('realisations', nom, 'index.html'),
