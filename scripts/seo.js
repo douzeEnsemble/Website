@@ -86,6 +86,11 @@ export const SEO = {
     description:
       'Quine, un bingo à grilles personnalisées avec détection automatique du bingo : fonctionnalités et captures d’écran.',
   },
+  [join('realisations', 'devinequoi', 'index.html')]: {
+    title: 'DevineQuoi · douzeEnsemble',
+    description:
+      'DevineQuoi, un quiz ou un sondage par QR code avec dévoilement des résultats par l’organisateur : fonctionnalités et captures d’écran.',
+  },
   [join('contact', 'index.html')]: {
     title: 'Contact – votre projet de site ou d’application · douzeEnsemble',
     description:
